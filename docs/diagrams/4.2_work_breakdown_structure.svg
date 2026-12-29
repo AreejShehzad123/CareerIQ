@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#1F2A44">
+  <defs>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="1.5" dy="2" stdDeviation="1.2" flood-color="#8A95A8" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- ===================== TITLE ===================== -->
+  <text x="40" y="56" font-size="32" font-weight="bold" fill="#1F2A44">Work Breakdown Structure (WBS)</text>
+
+  <!-- ===================== PROJECT INFO TABLE ===================== -->
+  <!-- Row 1 -->
+  <rect x="40"  y="90"  width="150" height="34" fill="#7F8BA3" stroke="#5A6680" stroke-width="0.8"/>
+  <text x="115" y="112" text-anchor="middle" font-weight="bold" fill="#FFFFFF">Project Title</text>
+  <rect x="190" y="90"  width="500" height="34" fill="#FFFFFF" stroke="#5A6680" stroke-width="0.8"/>
+  <text x="200" y="112" fill="#1F2A44">CareerIQ — Career Recommendation and Skills Gap Analysis System</text>
+
+  <rect x="840"  y="90"  width="150" height="34" fill="#7F8BA3" stroke="#5A6680" stroke-width="0.8"/>
+  <text x="915"  y="112" text-anchor="middle" font-weight="bold" fill="#FFFFFF">Institution</text>
+  <rect x="990"  y="90"  width="570" height="34" fill="#FFFFFF" stroke="#5A6680" stroke-width="0.8"/>
+  <text x="1000" y="112" fill="#1F2A44">BSCS Final Year Project</text>
+
+  <!-- Row 2 -->
+  <rect x="40"  y="124" width="150" height="34" fill="#7F8BA3" stroke="#5A6680" stroke-width="0.8"/>
+  <text x="115" y="146" text-anchor="middle" font-weight="bold" fill="#FFFFFF">Project Team</text>
+  <rect x="190" y="124" width="500" height="34" fill="#FFFFFF" stroke="#5A6680" stroke-width="0.8"/>
+  <text x="200" y="146" fill="#1F2A44">Ayesha Saeed Alvi (233580) · Areej Shehzad (233548)</text>
+
+  <rect x="840"  y="124" width="150" height="34" fill="#7F8BA3" stroke="#5A6680" stroke-width="0.8"/>
+  <text x="915"  y="146" text-anchor="middle" font-weight="bold" fill="#FFFFFF">Date</text>
+  <rect x="990"  y="124" width="570" height="34" fill="#FFFFFF" stroke="#5A6680" stroke-width="0.8"/>
+  <text x="1000" y="146" fill="#1F2A44">November 2026</text>
+
+  <!-- ===================== ROOT (Project Title) ===================== -->
+  <g filter="url(#sh)">
+    <rect x="620" y="200" width="360" height="60" rx="14" ry="14" fill="#6B7A98" stroke="#4A5970" stroke-width="1.2"/>
+  </g>
+  <text x="800" y="235" text-anchor="middle" fill="#FFFFFF" font-weight="bold" font-size="16">CareerIQ FYP</text>
+
+  <!-- Trunk line down -->
+  <line x1="800" y1="260" x2="800" y2="290" stroke="#5A6680" stroke-width="1.2"/>
+
+  <!-- Horizontal bar for Level 1 (4 activities) -->
+  <!-- Centers at: 200, 600, 1000, 1400 -->
+  <line x1="200" y1="290" x2="1400" y2="290" stroke="#5A6680" stroke-width="1.2"/>
+  <line x1="200" y1="290" x2="200" y2="320" stroke="#5A6680" stroke-width="1.2"/>
+  <line x1="600" y1="290" x2="600" y2="320" stroke="#5A6680" stroke-width="1.2"/>
+  <line x1="1000" y1="290" x2="1000" y2="320" stroke="#5A6680" stroke-width="1.2"/>
+  <line x1="1400" y1="290" x2="1400" y2="320" stroke="#5A6680" stroke-width="1.2"/>
+
+  <!-- ===================== LEVEL 1 (4 Activities) ===================== -->
+  <g filter="url(#sh)">
+    <rect x="50" y="320" width="300" height="60" rx="14" ry="14" fill="#8695B3" stroke="#5A6680" stroke-width="1.2"/>
+  </g>
+  <text x="200" y="348" text-anchor="middle" fill="#FFFFFF" font-weight="bold" font-size="13">1  Planning &amp; Requirements</text>
+  <text x="200" y="368" text-anchor="middle" fill="#FFFFFF" font-size="10">Project management · Analysis · SRS</text>
+
+  <g filter="url(#sh)">
+    <rect x="450" y="320" width="300" height="60" rx="14" ry="14" fill="#8695B3" stroke="#5A6680" stroke-width="1.2"/>
+  </g>
+  <text x="600" y="348" text-anchor="middle" fill="#FFFFFF" font-weight="bold" font-size="13">2  System Design</text>
+  <text x="600" y="368" text-anchor="middle" fill="#FFFFFF" font-size="10">Architecture · UI/UX · Database</text>
+
+  <g filter="url(#sh)">
+    <rect x="850" y="320" width="300" height="60" rx="14" ry="14" fill="#8695B3" stroke="#5A6680" stroke-width="1.2"/>
+  </g>
+  <text x="1000" y="348" text-anchor="middle" fill="#FFFFFF" font-weight="bold" font-size="13">3  Development</text>
+  <text x="1000" y="368" text-anchor="middle" fill="#FFFFFF" font-size="10">Backend · Frontend · Integration</text>
+
+  <g filter="url(#sh)">
+    <rect x="1250" y="320" width="300" height="60" rx="14" ry="14" fill="#8695B3" stroke="#5A6680" stroke-width="1.2"/>
+  </g>
+  <text x="1400" y="348" text-anchor="middle" fill="#FFFFFF" font-weight="bold" font-size="13">4  Testing &amp; Delivery</text>
+  <text x="1400" y="368" text-anchor="middle" fill="#FFFFFF" font-size="10">QA · Deployment · Documentation</text>
+
+  <!-- Connectors from L1 down to L2 row -->
+  <line x1="200" y1="380" x2="200" y2="410" stroke="#5A6680" stroke-width="1"/>
+  <line x1="100" y1="410" x2="300" y2="410" stroke="#5A6680" stroke-width="1"/>
+  <line x1="100" y1="410" x2="100" y2="440" stroke="#5A6680" stroke-width="1"/>
+  <line x1="200" y1="410" x2="200" y2="440" stroke="#5A6680" stroke-width="1"/>
+  <line x1="300" y1="410" x2="300" y2="440" stroke="#5A6680" stroke-width="1"/>
+
+  <line x1="600" y1="380" x2="600" y2="410" stroke="#5A6680" stroke-width="1"/>
+  <line x1="500" y1="410" x2="700" y2="410" stroke="#5A6680" stroke-width="1"/>
+  <line x1="500" y1="410" x2="500" y2="440" stroke="#5A6680" stroke-width="1"/>
+  <line x1="600" y1="410" x2="600" y2="440" stroke="#5A6680" stroke-width="1"/>
+  <line x1="700" y1="410" x2="700" y2="440" stroke="#5A6680" stroke-width="1"/>
+
+  <line x1="1000" y1="380" x2="1000" y2="410" stroke="#5A6680" stroke-width="1"/>
+  <line x1="900" y1="410" x2="1100" y2="410" stroke="#5A6680" stroke-width="1"/>
+  <line x1="900" y1="410" x2="900" y2="440" stroke="#5A6680" stroke-width="1"/>
+  <line x1="1000" y1="410" x2="1000" y2="440" stroke="#5A6680" stroke-width="1"/>
+  <line x1="1100" y1="410" x2="1100" y2="440" stroke="#5A6680" stroke-width="1"/>
+
+  <line x1="1400" y1="380" x2="1400" y2="410" stroke="#5A6680" stroke-width="1"/>
+  <line x1="1300" y1="410" x2="1500" y2="410" stroke="#5A6680" stroke-width="1"/>
+  <line x1="1300" y1="410" x2="1300" y2="440" stroke="#5A6680" stroke-width="1"/>
+  <line x1="1400" y1="410" x2="1400" y2="440" stroke="#5A6680" stroke-width="1"/>
+  <line x1="1500" y1="410" x2="1500" y2="440" stroke="#5A6680" stroke-width="1"/>
+
+  <!-- ===================== LEVEL 2 (3 Tasks per L1) ===================== -->
+  <!-- Activity 1: 1.1, 1.2, 1.3 -->
+  <g filter="url(#sh)"><rect x="50"  y="440" width="100" height="70" rx="12" ry="12" fill="#B3BECF" stroke="#7B8699" stroke-width="1"/></g>
+  <text x="100" y="470" text-anchor="middle" font-weight="bold" font-size="12">1.1</text>
+  <text x="100" y="488" text-anchor="middle" font-size="11">Project</text>
+  <text x="100" y="502" text-anchor="middle" font-size="11">Planning</text>
+
+  <g filter="url(#sh)"><rect x="155" y="440" width="100" height="70" rx="12" ry="12" fill="#B3BECF" stroke="#7B8699" stroke-width="1"/></g>
+  <text x="205" y="470" text-anchor="middle" font-weight="bold" font-size="12">1.2</text>
+  <text x="205" y="488" text-anchor="middle" font-size="11">Requirements</text>
+  <text x="205" y="502" text-anchor="middle" font-size="11">Analysis</text>
+
+  <g filter="url(#sh)"><rect x="260" y="440" width="100" height="70" rx="12" ry="12" fill="#B3BECF" stroke="#7B8699" stroke-width="1"/></g>
+  <text x="310" y="470" text-anchor="middle" font-weight="bold" font-size="12">1.3</text>
+  <text x="310" y="488" text-anchor="middle" font-size="11">SRS &amp;</text>
+  <text x="310" y="502" text-anchor="middle" font-size="11">Documentation</text>
+
+  <!-- Activity 2 -->
+  <g filter="url(#sh)"><rect x="450" y="440" width="100" height="70" rx="12" ry="12" fill="#B3BECF" stroke="#7B8699" stroke-width="1"/></g>
+  <text x="500" y="470" text-anchor="middle" font-weight="bold" font-size="12">2.1</text>
+  <text x="500" y="488" text-anchor="middle" font-size="11">Architecture</text>
+  <text x="500" y="502" text-anchor="middle" font-size="11">Design</text>
+
+  <g filter="url(#sh)"><rect x="555" y="440" width="100" height="70" rx="12" ry="12" fill="#B3BECF" stroke="#7B8699" stroke-width="1"/></g>
+  <text x="605" y="470" text-anchor="middle" font-weight="bold" font-size="12">2.2</text>
+  <text x="605" y="488" text-anchor="middle" font-size="11">UI / UX</text>
+  <text x="605" y="502" text-anchor="middle" font-size="11">Design</text>
+
+  <g filter="url(#sh)"><rect x="660" y="440" width="100" height="70" rx="12" ry="12" fill="#B3BECF" stroke="#7B8699" stroke-width="1"/></g>
+  <text x="710" y="470" text-anchor="middle" font-weight="bold" font-size="12">2.3</text>
+  <text x="710" y="488" text-anchor="middle" font-size="11">Database &amp;</text>
+  <text x="710" y="502" text-anchor="middle" font-size="11">Algorithms</text>
+
+  <!-- Activity 3 -->
+  <g filter="url(#sh)"><rect x="850" y="440" width="100" height="70" rx="12" ry="12" fill="#B3BECF" stroke="#7B8699" stroke-width="1"/></g>
+  <text x="900" y="470" text-anchor="middle" font-weight="bold" font-size="12">3.1</text>
+  <text x="900" y="488" text-anchor="middle" font-size="11">Backend</text>
+  <text x="900" y="502" text-anchor="middle" font-size="11">Development</text>
+
+  <g filter="url(#sh)"><rect x="955" y="440" width="100" height="70" rx="12" ry="12" fill="#B3BECF" stroke="#7B8699" stroke-width="1"/></g>
+  <text x="1005" y="470" text-anchor="middle" font-weight="bold" font-size="12">3.2</text>
+  <text x="1005" y="488" text-anchor="middle" font-size="11">Frontend</text>
+  <text x="1005" y="502" text-anchor="middle" font-size="11">Development</text>
+
+  <g filter="url(#sh)"><rect x="1060" y="440" width="100" height="70" rx="12" ry="12" fill="#B3BECF" stroke="#7B8699" stroke-width="1"/></g>
+  <text x="1110" y="470" text-anchor="middle" font-weight="bold" font-size="12">3.3</text>
+  <text x="1110" y="488" text-anchor="middle" font-size="11">Integration &amp;</text>
+  <text x="1110" y="502" text-anchor="middle" font-size="11">Networking</text>
+
+  <!-- Activity 4 -->
+  <g filter="url(#sh)"><rect x="1250" y="440" width="100" height="70" rx="12" ry="12" fill="#B3BECF" stroke="#7B8699" stroke-width="1"/></g>
+  <text x="1300" y="470" text-anchor="middle" font-weight="bold" font-size="12">4.1</text>
+  <text x="1300" y="488" text-anchor="middle" font-size="11">Testing &amp;</text>
+  <text x="1300" y="502" text-anchor="middle" font-size="11">Quality Assurance</text>
+
+  <g filter="url(#sh)"><rect x="1355" y="440" width="100" height="70" rx="12" ry="12" fill="#B3BECF" stroke="#7B8699" stroke-width="1"/></g>
+  <text x="1405" y="470" text-anchor="middle" font-weight="bold" font-size="12">4.2</text>
+  <text x="1405" y="488" text-anchor="middle" font-size="11">Deployment</text>
+  <text x="1405" y="502" text-anchor="middle" font-size="11">&amp; Release</text>
+
+  <g filter="url(#sh)"><rect x="1460" y="440" width="100" height="70" rx="12" ry="12" fill="#B3BECF" stroke="#7B8699" stroke-width="1"/></g>
+  <text x="1510" y="470" text-anchor="middle" font-weight="bold" font-size="12">4.3</text>
+  <text x="1510" y="488" text-anchor="middle" font-size="11">Documentation</text>
+  <text x="1510" y="502" text-anchor="middle" font-size="11">&amp; Final Delivery</text>
+
+  <!-- Connectors from L2 down to L3 panels -->
+  <!-- L2 boxes center x, panel starts at y=540 -->
+  <line x1="100" y1="510" x2="100" y2="540" stroke="#7B8699" stroke-width="0.8"/>
+  <line x1="205" y1="510" x2="205" y2="540" stroke="#7B8699" stroke-width="0.8"/>
+  <line x1="310" y1="510" x2="310" y2="540" stroke="#7B8699" stroke-width="0.8"/>
+  <line x1="500" y1="510" x2="500" y2="540" stroke="#7B8699" stroke-width="0.8"/>
+  <line x1="605" y1="510" x2="605" y2="540" stroke="#7B8699" stroke-width="0.8"/>
+  <line x1="710" y1="510" x2="710" y2="540" stroke="#7B8699" stroke-width="0.8"/>
+  <line x1="900" y1="510" x2="900" y2="540" stroke="#7B8699" stroke-width="0.8"/>
+  <line x1="1005" y1="510" x2="1005" y2="540" stroke="#7B8699" stroke-width="0.8"/>
+  <line x1="1110" y1="510" x2="1110" y2="540" stroke="#7B8699" stroke-width="0.8"/>
+  <line x1="1300" y1="510" x2="1300" y2="540" stroke="#7B8699" stroke-width="0.8"/>
+  <line x1="1405" y1="510" x2="1405" y2="540" stroke="#7B8699" stroke-width="0.8"/>
+  <line x1="1510" y1="510" x2="1510" y2="540" stroke="#7B8699" stroke-width="0.8"/>
+
+  <!-- ===================== LEVEL 3 (Subtask Panels) ===================== -->
+  <!-- Panel width = 100, height varies by count -->
+  <!-- Panel 1.1 (5 subtasks) -->
+  <g filter="url(#sh)"><rect x="50" y="540" width="100" height="195" rx="12" ry="12" fill="#E6EAF0" stroke="#A8B4CC" stroke-width="0.8"/></g>
+  <text x="100" y="564" text-anchor="middle" font-weight="bold" font-size="10.5">1.1.1 Scope</text>
+  <text x="100" y="577" text-anchor="middle" font-size="9.5">definition</text>
+  <text x="100" y="601" text-anchor="middle" font-weight="bold" font-size="10.5">1.1.2 Phase</text>
+  <text x="100" y="614" text-anchor="middle" font-size="9.5">planning (10)</text>
+  <text x="100" y="638" text-anchor="middle" font-weight="bold" font-size="10.5">1.1.3 Task</text>
+  <text x="100" y="651" text-anchor="middle" font-size="9.5">scheduling</text>
+  <text x="100" y="675" text-anchor="middle" font-weight="bold" font-size="10.5">1.1.4 Risk</text>
+  <text x="100" y="688" text-anchor="middle" font-size="9.5">register</text>
+  <text x="100" y="712" text-anchor="middle" font-weight="bold" font-size="10.5">1.1.5 Version</text>
+  <text x="100" y="725" text-anchor="middle" font-size="9.5">control (git)</text>
+
+  <!-- Panel 1.2 (4 subtasks) -->
+  <g filter="url(#sh)"><rect x="155" y="540" width="100" height="158" rx="12" ry="12" fill="#E6EAF0" stroke="#A8B4CC" stroke-width="0.8"/></g>
+  <text x="205" y="564" text-anchor="middle" font-weight="bold" font-size="10.5">1.2.1 Problem</text>
+  <text x="205" y="577" text-anchor="middle" font-size="9.5">statement</text>
+  <text x="205" y="601" text-anchor="middle" font-weight="bold" font-size="10.5">1.2.2 Stakeholder</text>
+  <text x="205" y="614" text-anchor="middle" font-size="9.5">analysis</text>
+  <text x="205" y="638" text-anchor="middle" font-weight="bold" font-size="10.5">1.2.3 Functional</text>
+  <text x="205" y="651" text-anchor="middle" font-size="9.5">requirements</text>
+  <text x="205" y="675" text-anchor="middle" font-weight="bold" font-size="10.5">1.2.4 Non-functional</text>
+  <text x="205" y="688" text-anchor="middle" font-size="9.5">requirements</text>
+
+  <!-- Panel 1.3 (3 subtasks) -->
+  <g filter="url(#sh)"><rect x="260" y="540" width="100" height="121" rx="12" ry="12" fill="#E6EAF0" stroke="#A8B4CC" stroke-width="0.8"/></g>
+  <text x="310" y="564" text-anchor="middle" font-weight="bold" font-size="10.5">1.3.1 Use case</text>
+  <text x="310" y="577" text-anchor="middle" font-size="9.5">modeling</text>
+  <text x="310" y="601" text-anchor="middle" font-weight="bold" font-size="10.5">1.3.2 SRS</text>
+  <text x="310" y="614" text-anchor="middle" font-size="9.5">document</text>
+  <text x="310" y="638" text-anchor="middle" font-weight="bold" font-size="10.5">1.3.3 Supervisor</text>
+  <text x="310" y="651" text-anchor="middle" font-size="9.5">review</text>
+
+  <!-- ====== Activity 2 panels ====== -->
+  <!-- Panel 2.1 (5) -->
+  <g filter="url(#sh)"><rect x="450" y="540" width="100" height="195" rx="12" ry="12" fill="#E6EAF0" stroke="#A8B4CC" stroke-width="0.8"/></g>
+  <text x="500" y="564" text-anchor="middle" font-weight="bold" font-size="10.5">2.1.1 Layered</text>
+  <text x="500" y="577" text-anchor="middle" font-size="9.5">architecture</text>
+  <text x="500" y="601" text-anchor="middle" font-weight="bold" font-size="10.5">2.1.2 Component</text>
+  <text x="500" y="614" text-anchor="middle" font-size="9.5">design</text>
+  <text x="500" y="638" text-anchor="middle" font-weight="bold" font-size="10.5">2.1.3 API</text>
+  <text x="500" y="651" text-anchor="middle" font-size="9.5">contract (REST)</text>
+  <text x="500" y="675" text-anchor="middle" font-weight="bold" font-size="10.5">2.1.4 Security</text>
+  <text x="500" y="688" text-anchor="middle" font-size="9.5">design</text>
+  <text x="500" y="712" text-anchor="middle" font-weight="bold" font-size="10.5">2.1.5 Sequence</text>
+  <text x="500" y="725" text-anchor="middle" font-size="9.5">diagrams</text>
+
+  <!-- Panel 2.2 (4) -->
+  <g filter="url(#sh)"><rect x="555" y="540" width="100" height="158" rx="12" ry="12" fill="#E6EAF0" stroke="#A8B4CC" stroke-width="0.8"/></g>
+  <text x="605" y="564" text-anchor="middle" font-weight="bold" font-size="10.5">2.2.1 Wireframes</text>
+  <text x="605" y="577" text-anchor="middle" font-size="9.5">(30+ screens)</text>
+  <text x="605" y="601" text-anchor="middle" font-weight="bold" font-size="10.5">2.2.2 Design A</text>
+  <text x="605" y="614" text-anchor="middle" font-size="9.5">mock-ups</text>
+  <text x="605" y="638" text-anchor="middle" font-weight="bold" font-size="10.5">2.2.3 Theme</text>
+  <text x="605" y="651" text-anchor="middle" font-size="9.5">tokens</text>
+  <text x="605" y="675" text-anchor="middle" font-weight="bold" font-size="10.5">2.2.4 User</text>
+  <text x="605" y="688" text-anchor="middle" font-size="9.5">flow diagrams</text>
+
+  <!-- Panel 2.3 (3) -->
+  <g filter="url(#sh)"><rect x="660" y="540" width="100" height="121" rx="12" ry="12" fill="#E6EAF0" stroke="#A8B4CC" stroke-width="0.8"/></g>
+  <text x="710" y="564" text-anchor="middle" font-weight="bold" font-size="10.5">2.3.1 MongoDB</text>
+  <text x="710" y="577" text-anchor="middle" font-size="9.5">schema (14 coll.)</text>
+  <text x="710" y="601" text-anchor="middle" font-weight="bold" font-size="10.5">2.3.2 Scoring</text>
+  <text x="710" y="614" text-anchor="middle" font-size="9.5">algorithms</text>
+  <text x="710" y="638" text-anchor="middle" font-weight="bold" font-size="10.5">2.3.3 Weighted</text>
+  <text x="710" y="651" text-anchor="middle" font-size="9.5">recommender</text>
+
+  <!-- ====== Activity 3 panels ====== -->
+  <!-- Panel 3.1 (6) -->
+  <g filter="url(#sh)"><rect x="850" y="540" width="100" height="232" rx="12" ry="12" fill="#E6EAF0" stroke="#A8B4CC" stroke-width="0.8"/></g>
+  <text x="900" y="564" text-anchor="middle" font-weight="bold" font-size="10.5">3.1.1 Flask</text>
+  <text x="900" y="577" text-anchor="middle" font-size="9.5">app factory</text>
+  <text x="900" y="601" text-anchor="middle" font-weight="bold" font-size="10.5">3.1.2 Auth</text>
+  <text x="900" y="614" text-anchor="middle" font-size="9.5">JWT + Argon2</text>
+  <text x="900" y="638" text-anchor="middle" font-weight="bold" font-size="10.5">3.1.3</text>
+  <text x="900" y="651" text-anchor="middle" font-size="9.5">Assessments</text>
+  <text x="900" y="675" text-anchor="middle" font-weight="bold" font-size="10.5">3.1.4</text>
+  <text x="900" y="688" text-anchor="middle" font-size="9.5">Recommendations</text>
+  <text x="900" y="712" text-anchor="middle" font-weight="bold" font-size="10.5">3.1.5 Roadmaps</text>
+  <text x="900" y="725" text-anchor="middle" font-size="9.5">&amp; Interview</text>
+  <text x="900" y="749" text-anchor="middle" font-weight="bold" font-size="10.5">3.1.6 Reports</text>
+  <text x="900" y="762" text-anchor="middle" font-size="9.5">Astro · Admin</text>
+
+  <!-- Panel 3.2 (6) -->
+  <g filter="url(#sh)"><rect x="955" y="540" width="100" height="232" rx="12" ry="12" fill="#E6EAF0" stroke="#A8B4CC" stroke-width="0.8"/></g>
+  <text x="1005" y="564" text-anchor="middle" font-weight="bold" font-size="10.5">3.2.1 Flutter</text>
+  <text x="1005" y="577" text-anchor="middle" font-size="9.5">app shell</text>
+  <text x="1005" y="601" text-anchor="middle" font-weight="bold" font-size="10.5">3.2.2 Auth</text>
+  <text x="1005" y="614" text-anchor="middle" font-size="9.5">screens</text>
+  <text x="1005" y="638" text-anchor="middle" font-weight="bold" font-size="10.5">3.2.3 Assessment</text>
+  <text x="1005" y="651" text-anchor="middle" font-size="9.5">screens</text>
+  <text x="1005" y="675" text-anchor="middle" font-weight="bold" font-size="10.5">3.2.4 Results</text>
+  <text x="1005" y="688" text-anchor="middle" font-size="9.5">+ Roadmap</text>
+  <text x="1005" y="712" text-anchor="middle" font-weight="bold" font-size="10.5">3.2.5 Interview</text>
+  <text x="1005" y="725" text-anchor="middle" font-size="9.5">+ Reports</text>
+  <text x="1005" y="749" text-anchor="middle" font-weight="bold" font-size="10.5">3.2.6 Astro</text>
+  <text x="1005" y="762" text-anchor="middle" font-size="9.5">+ Admin</text>
+
+  <!-- Panel 3.3 (4) -->
+  <g filter="url(#sh)"><rect x="1060" y="540" width="100" height="158" rx="12" ry="12" fill="#E6EAF0" stroke="#A8B4CC" stroke-width="0.8"/></g>
+  <text x="1110" y="564" text-anchor="middle" font-weight="bold" font-size="10.5">3.3.1 Dio HTTP</text>
+  <text x="1110" y="577" text-anchor="middle" font-size="9.5">client + JWT</text>
+  <text x="1110" y="601" text-anchor="middle" font-weight="bold" font-size="10.5">3.3.2 Riverpod</text>
+  <text x="1110" y="614" text-anchor="middle" font-size="9.5">state mgmt</text>
+  <text x="1110" y="638" text-anchor="middle" font-weight="bold" font-size="10.5">3.3.3 Router</text>
+  <text x="1110" y="651" text-anchor="middle" font-size="9.5">guards</text>
+  <text x="1110" y="675" text-anchor="middle" font-weight="bold" font-size="10.5">3.3.4 Error</text>
+  <text x="1110" y="688" text-anchor="middle" font-size="9.5">handling</text>
+
+  <!-- ====== Activity 4 panels ====== -->
+  <!-- Panel 4.1 (5) -->
+  <g filter="url(#sh)"><rect x="1250" y="540" width="100" height="195" rx="12" ry="12" fill="#E6EAF0" stroke="#A8B4CC" stroke-width="0.8"/></g>
+  <text x="1300" y="564" text-anchor="middle" font-weight="bold" font-size="10.5">4.1.1 Unit tests</text>
+  <text x="1300" y="577" text-anchor="middle" font-size="9.5">(pytest)</text>
+  <text x="1300" y="601" text-anchor="middle" font-weight="bold" font-size="10.5">4.1.2 Integration</text>
+  <text x="1300" y="614" text-anchor="middle" font-size="9.5">tests</text>
+  <text x="1300" y="638" text-anchor="middle" font-weight="bold" font-size="10.5">4.1.3 475+ tests</text>
+  <text x="1300" y="651" text-anchor="middle" font-size="9.5">passing</text>
+  <text x="1300" y="675" text-anchor="middle" font-weight="bold" font-size="10.5">4.1.4 UAT</text>
+  <text x="1300" y="688" text-anchor="middle" font-size="9.5">with users</text>
+  <text x="1300" y="712" text-anchor="middle" font-weight="bold" font-size="10.5">4.1.5 Regression</text>
+  <text x="1300" y="725" text-anchor="middle" font-size="9.5">testing</text>
+
+  <!-- Panel 4.2 (4) -->
+  <g filter="url(#sh)"><rect x="1355" y="540" width="100" height="158" rx="12" ry="12" fill="#E6EAF0" stroke="#A8B4CC" stroke-width="0.8"/></g>
+  <text x="1405" y="564" text-anchor="middle" font-weight="bold" font-size="10.5">4.2.1 MongoDB</text>
+  <text x="1405" y="577" text-anchor="middle" font-size="9.5">Atlas setup</text>
+  <text x="1405" y="601" text-anchor="middle" font-weight="bold" font-size="10.5">4.2.2 Backend</text>
+  <text x="1405" y="614" text-anchor="middle" font-size="9.5">(waitress)</text>
+  <text x="1405" y="638" text-anchor="middle" font-weight="bold" font-size="10.5">4.2.3 Web</text>
+  <text x="1405" y="651" text-anchor="middle" font-size="9.5">build + host</text>
+  <text x="1405" y="675" text-anchor="middle" font-weight="bold" font-size="10.5">4.2.4 Android</text>
+  <text x="1405" y="688" text-anchor="middle" font-size="9.5">APK build</text>
+
+  <!-- Panel 4.3 (5) -->
+  <g filter="url(#sh)"><rect x="1460" y="540" width="100" height="195" rx="12" ry="12" fill="#E6EAF0" stroke="#A8B4CC" stroke-width="0.8"/></g>
+  <text x="1510" y="564" text-anchor="middle" font-weight="bold" font-size="10.5">4.3.1 Technical</text>
+  <text x="1510" y="577" text-anchor="middle" font-size="9.5">documentation</text>
+  <text x="1510" y="601" text-anchor="middle" font-weight="bold" font-size="10.5">4.3.2 User</text>
+  <text x="1510" y="614" text-anchor="middle" font-size="9.5">manual</text>
+  <text x="1510" y="638" text-anchor="middle" font-weight="bold" font-size="10.5">4.3.3 Setup</text>
+  <text x="1510" y="651" text-anchor="middle" font-size="9.5">guide</text>
+  <text x="1510" y="675" text-anchor="middle" font-weight="bold" font-size="10.5">4.3.4 Final</text>
+  <text x="1510" y="688" text-anchor="middle" font-size="9.5">FYP report</text>
+  <text x="1510" y="712" text-anchor="middle" font-weight="bold" font-size="10.5">4.3.5 Viva</text>
+  <text x="1510" y="725" text-anchor="middle" font-size="9.5">presentation</text>
+
+  <!-- Figure caption -->
+  <text x="800" y="810" text-anchor="middle" font-weight="bold" font-size="13">Figure 4.2 — Work Breakdown Structure (WBS)</text>
+</svg>

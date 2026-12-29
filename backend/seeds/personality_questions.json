@@ -1,0 +1,242 @@
+[
+  {
+    "dimension": "EI",
+    "pole": "E",
+    "text": "I feel energized after spending time with a large group of people.",
+    "id": "p01"
+  },
+  {
+    "dimension": "EI",
+    "pole": "E",
+    "text": "I usually start conversations with people I have just met.",
+    "id": "p02"
+  },
+  {
+    "dimension": "EI",
+    "pole": "E",
+    "text": "I think best when I talk ideas through out loud.",
+    "id": "p03"
+  },
+  {
+    "dimension": "EI",
+    "pole": "E",
+    "text": "I enjoy being the center of attention in a group.",
+    "id": "p04"
+  },
+  {
+    "dimension": "EI",
+    "pole": "E",
+    "text": "I prefer a busy, lively environment to a quiet one.",
+    "id": "p05"
+  },
+  {
+    "dimension": "EI",
+    "pole": "I",
+    "text": "I need time alone to recharge after social events.",
+    "id": "p06"
+  },
+  {
+    "dimension": "EI",
+    "pole": "I",
+    "text": "I prefer to think things through before I speak.",
+    "id": "p07"
+  },
+  {
+    "dimension": "EI",
+    "pole": "I",
+    "text": "I am happiest working on my own or with one or two people.",
+    "id": "p08"
+  },
+  {
+    "dimension": "EI",
+    "pole": "I",
+    "text": "I keep my feelings and thoughts mostly to myself.",
+    "id": "p09"
+  },
+  {
+    "dimension": "EI",
+    "pole": "I",
+    "text": "I choose a few close friends over a large circle.",
+    "id": "p10"
+  },
+  {
+    "dimension": "SN",
+    "pole": "S",
+    "text": "I trust facts and proven methods more than new theories.",
+    "id": "p11"
+  },
+  {
+    "dimension": "SN",
+    "pole": "S",
+    "text": "I pay close attention to practical details.",
+    "id": "p12"
+  },
+  {
+    "dimension": "SN",
+    "pole": "S",
+    "text": "I prefer clear, step-by-step instructions.",
+    "id": "p13"
+  },
+  {
+    "dimension": "SN",
+    "pole": "S",
+    "text": "I focus on what is real and present rather than what might be.",
+    "id": "p14"
+  },
+  {
+    "dimension": "SN",
+    "pole": "S",
+    "text": "I learn best by doing and seeing concrete examples.",
+    "id": "p15"
+  },
+  {
+    "dimension": "SN",
+    "pole": "N",
+    "text": "I often think about future possibilities and what could be.",
+    "id": "p16"
+  },
+  {
+    "dimension": "SN",
+    "pole": "N",
+    "text": "I enjoy exploring abstract ideas and patterns.",
+    "id": "p17"
+  },
+  {
+    "dimension": "SN",
+    "pole": "N",
+    "text": "I like to come up with new ways of doing things.",
+    "id": "p18"
+  },
+  {
+    "dimension": "SN",
+    "pole": "N",
+    "text": "I trust my hunches about people and situations.",
+    "id": "p19"
+  },
+  {
+    "dimension": "SN",
+    "pole": "N",
+    "text": "I get bored when tasks are repetitive and routine.",
+    "id": "p20"
+  },
+  {
+    "dimension": "TF",
+    "pole": "T",
+    "text": "I make decisions based on logic rather than feelings.",
+    "id": "p21"
+  },
+  {
+    "dimension": "TF",
+    "pole": "T",
+    "text": "I value being fair and objective over being agreeable.",
+    "id": "p22"
+  },
+  {
+    "dimension": "TF",
+    "pole": "T",
+    "text": "I find it easy to give blunt, honest feedback.",
+    "id": "p23"
+  },
+  {
+    "dimension": "TF",
+    "pole": "T",
+    "text": "I analyze problems before considering how people feel.",
+    "id": "p24"
+  },
+  {
+    "dimension": "TF",
+    "pole": "T",
+    "text": "I would rather be seen as competent than as caring.",
+    "id": "p25"
+  },
+  {
+    "dimension": "TF",
+    "pole": "F",
+    "text": "I consider how a decision will affect people's feelings.",
+    "id": "p26"
+  },
+  {
+    "dimension": "TF",
+    "pole": "F",
+    "text": "I find it important to keep harmony in a group.",
+    "id": "p27"
+  },
+  {
+    "dimension": "TF",
+    "pole": "F",
+    "text": "I often put others' needs ahead of my own.",
+    "id": "p28"
+  },
+  {
+    "dimension": "TF",
+    "pole": "F",
+    "text": "I am moved easily by other people's stories.",
+    "id": "p29"
+  },
+  {
+    "dimension": "TF",
+    "pole": "F",
+    "text": "I prefer to encourage rather than criticize.",
+    "id": "p30"
+  },
+  {
+    "dimension": "JP",
+    "pole": "J",
+    "text": "I like to plan my work and stick to the plan.",
+    "id": "p31"
+  },
+  {
+    "dimension": "JP",
+    "pole": "J",
+    "text": "I feel uneasy when a task is left unfinished.",
+    "id": "p32"
+  },
+  {
+    "dimension": "JP",
+    "pole": "J",
+    "text": "I prefer to have clear deadlines and structure.",
+    "id": "p33"
+  },
+  {
+    "dimension": "JP",
+    "pole": "J",
+    "text": "I keep my space and schedule organized.",
+    "id": "p34"
+  },
+  {
+    "dimension": "JP",
+    "pole": "J",
+    "text": "I like to make decisions quickly and move on.",
+    "id": "p35"
+  },
+  {
+    "dimension": "JP",
+    "pole": "P",
+    "text": "I prefer to keep my options open rather than commit early.",
+    "id": "p36"
+  },
+  {
+    "dimension": "JP",
+    "pole": "P",
+    "text": "I work best in short bursts close to a deadline.",
+    "id": "p37"
+  },
+  {
+    "dimension": "JP",
+    "pole": "P",
+    "text": "I adapt easily when plans suddenly change.",
+    "id": "p38"
+  },
+  {
+    "dimension": "JP",
+    "pole": "P",
+    "text": "I enjoy spontaneous activities more than planned ones.",
+    "id": "p39"
+  },
+  {
+    "dimension": "JP",
+    "pole": "P",
+    "text": "I often start new things before finishing old ones.",
+    "id": "p40"
+  }
+]

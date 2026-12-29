@@ -1,0 +1,38 @@
+name: careeriq
+description: CareerIQ - Career Recommendation and Skills Gap Analysis System (web + Android).
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_riverpod: ^2.5.1
+  go_router: ^14.2.0
+  dio: ^5.5.0
+  google_fonts: ^6.2.1
+  shared_preferences: ^2.3.2
+
+  # UI animation + polish stack (Phase A + B redesign)
+  flutter_animate: ^4.5.0       # Declarative micro-interactions (fade, slide, shimmer, stagger)
+  animations: ^2.0.11           # Shared-axis + fade-through page transitions
+  lottie: ^3.1.2                # Hero illustrations (JSON vector animations)
+  cached_network_image: ^3.3.1  # For image placeholders with shimmer
+  confetti: ^0.7.0              # Celebration bursts (achievement unlocks)
+  speech_to_text: ^7.0.0        # Voice recognition for mock interviews (web + Android)
+  url_launcher: ^6.3.3
+  share_plus: ^13.3.1
+  pdf: ^3.11.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/lottie/
+    - assets/certificate_fonts/

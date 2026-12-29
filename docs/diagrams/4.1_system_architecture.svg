@@ -1,0 +1,299 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" font-family="Helvetica, Arial, sans-serif" font-size="11" fill="#000000">
+  <defs>
+    <filter id="sh" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="1.2" dy="1.6" stdDeviation="1.2" flood-color="#A0A0A0" flood-opacity="0.45"/>
+    </filter>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#000000"/>
+    </marker>
+  </defs>
+
+  <!-- Title -->
+  <text x="600" y="34" text-anchor="middle" font-size="20" font-weight="bold">CareerIQ — System Architecture</text>
+
+  <!-- ===================== CLIENT LAYER ===================== -->
+  <g filter="url(#sh)">
+    <rect x="310" y="60" width="580" height="80" rx="8" ry="8" fill="#DBEAF9" stroke="#5B7FA3" stroke-width="1.3"/>
+  </g>
+  <text x="600" y="78" text-anchor="middle" font-weight="bold">Client Layer</text>
+
+  <g filter="url(#sh)">
+    <rect x="335" y="88" width="160" height="44" rx="6" ry="6" fill="#B4D9FF" stroke="#4A7CB0" stroke-width="1.3"/>
+  </g>
+  <text x="415" y="106" text-anchor="middle" font-weight="bold">Flutter Web App</text>
+  <text x="415" y="122" text-anchor="middle" font-size="10">Chrome · responsive</text>
+
+  <g filter="url(#sh)">
+    <rect x="520" y="88" width="160" height="44" rx="6" ry="6" fill="#B4D9FF" stroke="#4A7CB0" stroke-width="1.3"/>
+  </g>
+  <text x="600" y="106" text-anchor="middle" font-weight="bold">Flutter Android App</text>
+  <text x="600" y="122" text-anchor="middle" font-size="10">native APK</text>
+
+  <g filter="url(#sh)">
+    <rect x="705" y="88" width="160" height="44" rx="6" ry="6" fill="#B4D9FF" stroke="#4A7CB0" stroke-width="1.3"/>
+  </g>
+  <text x="785" y="106" text-anchor="middle" font-weight="bold">Student / Admin</text>
+  <text x="785" y="122" text-anchor="middle" font-size="10">Role-based access</text>
+
+  <!-- Arrow down to API gateway -->
+  <line x1="600" y1="145" x2="600" y2="175" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+  <text x="615" y="165" font-size="10">HTTPS / JSON</text>
+
+  <!-- ===================== API GATEWAY ===================== -->
+  <g filter="url(#sh)">
+    <rect x="410" y="180" width="380" height="72" rx="8" ry="8" fill="#AEE5D8" stroke="#3E8B7C" stroke-width="1.3"/>
+  </g>
+  <text x="600" y="197" text-anchor="middle" font-weight="bold">API Gateway (Flask App)</text>
+
+  <g filter="url(#sh)">
+    <rect x="425" y="205" width="170" height="38" rx="5" ry="5" fill="#CFF0E5" stroke="#3E8B7C" stroke-width="1.1"/>
+  </g>
+  <text x="510" y="221" text-anchor="middle" font-weight="bold">JWT Authentication</text>
+  <text x="510" y="235" text-anchor="middle" font-size="10">access + refresh tokens</text>
+
+  <g filter="url(#sh)">
+    <rect x="605" y="205" width="170" height="38" rx="5" ry="5" fill="#CFF0E5" stroke="#3E8B7C" stroke-width="1.1"/>
+  </g>
+  <text x="690" y="221" text-anchor="middle" font-weight="bold">Rate Limiting + CORS</text>
+  <text x="690" y="235" text-anchor="middle" font-size="10">per-IP throttling</text>
+
+  <!-- ===================== LEFT SIDEBAR: DevOps ===================== -->
+  <g filter="url(#sh)">
+    <rect x="20" y="180" width="200" height="300" rx="8" ry="8" fill="#ECECEC" stroke="#8A8A8A" stroke-width="1.3"/>
+  </g>
+  <text x="120" y="200" text-anchor="middle" font-weight="bold">Development &amp;</text>
+  <text x="120" y="215" text-anchor="middle" font-weight="bold">Build Pipeline</text>
+
+  <g filter="url(#sh)">
+    <rect x="40" y="230" width="160" height="56" rx="5" ry="5" fill="#FFE5CC" stroke="#B57A3C" stroke-width="1.2"/>
+  </g>
+  <text x="120" y="250" text-anchor="middle" font-weight="bold">Git Version Control</text>
+  <text x="120" y="265" text-anchor="middle" font-size="10">branches · PRs</text>
+  <text x="120" y="278" text-anchor="middle" font-size="10">commit history</text>
+
+  <g filter="url(#sh)">
+    <rect x="40" y="298" width="160" height="56" rx="5" ry="5" fill="#FFE5CC" stroke="#B57A3C" stroke-width="1.2"/>
+  </g>
+  <text x="120" y="318" text-anchor="middle" font-weight="bold">pytest Test Suite</text>
+  <text x="120" y="333" text-anchor="middle" font-size="10">475+ unit / integration</text>
+  <text x="120" y="346" text-anchor="middle" font-size="10">mongomock in-memory</text>
+
+  <g filter="url(#sh)">
+    <rect x="40" y="366" width="160" height="56" rx="5" ry="5" fill="#FFE5CC" stroke="#B57A3C" stroke-width="1.2"/>
+  </g>
+  <text x="120" y="386" text-anchor="middle" font-weight="bold">Flutter Build</text>
+  <text x="120" y="401" text-anchor="middle" font-size="10">Web bundle</text>
+  <text x="120" y="414" text-anchor="middle" font-size="10">Android APK</text>
+
+  <g filter="url(#sh)">
+    <rect x="40" y="434" width="160" height="38" rx="5" ry="5" fill="#FFE5CC" stroke="#B57A3C" stroke-width="1.2"/>
+  </g>
+  <text x="120" y="449" text-anchor="middle" font-weight="bold">waitress / WSGI</text>
+  <text x="120" y="462" text-anchor="middle" font-size="10">production server</text>
+
+  <!-- ===================== LOAD BALANCER (conceptual) ===================== -->
+  <g filter="url(#sh)">
+    <rect x="460" y="265" width="280" height="38" rx="6" ry="6" fill="#AEE5D8" stroke="#3E8B7C" stroke-width="1.3"/>
+  </g>
+  <text x="600" y="280" text-anchor="middle" font-weight="bold">Request Router (Flask Blueprints)</text>
+  <text x="600" y="294" text-anchor="middle" font-size="10">dispatches /api/* to handlers</text>
+
+  <line x1="600" y1="252" x2="600" y2="265" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+  <line x1="600" y1="303" x2="600" y2="325" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+
+  <!-- ===================== SERVICE LAYER ===================== -->
+  <g filter="url(#sh)">
+    <rect x="310" y="330" width="580" height="240" rx="8" ry="8" fill="#D5F0D9" stroke="#3E8B4A" stroke-width="1.3"/>
+  </g>
+  <text x="600" y="350" text-anchor="middle" font-weight="bold">Application Services (Flask Blueprints + Service Layer)</text>
+
+  <!-- Row 1 services -->
+  <g filter="url(#sh)"><rect x="325" y="360" width="128" height="50" rx="6" ry="6" fill="#B8E5BE" stroke="#3E8B4A" stroke-width="1.1"/></g>
+  <text x="389" y="380" text-anchor="middle" font-weight="bold">Auth Service</text>
+  <text x="389" y="395" text-anchor="middle" font-size="10">signup / login</text>
+  <text x="389" y="406" text-anchor="middle" font-size="10">Argon2 + JWT</text>
+
+  <g filter="url(#sh)"><rect x="463" y="360" width="128" height="50" rx="6" ry="6" fill="#B8E5BE" stroke="#3E8B4A" stroke-width="1.1"/></g>
+  <text x="527" y="380" text-anchor="middle" font-weight="bold">Profile Service</text>
+  <text x="527" y="395" text-anchor="middle" font-size="10">personal dashboard</text>
+  <text x="527" y="406" text-anchor="middle" font-size="10">profile edit</text>
+
+  <g filter="url(#sh)"><rect x="601" y="360" width="128" height="50" rx="6" ry="6" fill="#B8E5BE" stroke="#3E8B4A" stroke-width="1.1"/></g>
+  <text x="665" y="380" text-anchor="middle" font-weight="bold">Assessments</text>
+  <text x="665" y="395" text-anchor="middle" font-size="10">personality / skills</text>
+  <text x="665" y="406" text-anchor="middle" font-size="10">interests</text>
+
+  <g filter="url(#sh)"><rect x="739" y="360" width="138" height="50" rx="6" ry="6" fill="#B8E5BE" stroke="#3E8B4A" stroke-width="1.1"/></g>
+  <text x="808" y="380" text-anchor="middle" font-weight="bold">Recommendations</text>
+  <text x="808" y="395" text-anchor="middle" font-size="10">explainable ranking</text>
+  <text x="808" y="406" text-anchor="middle" font-size="10">40/25/25/10 weights</text>
+
+  <!-- Row 2 services -->
+  <g filter="url(#sh)"><rect x="325" y="420" width="128" height="50" rx="6" ry="6" fill="#B8E5BE" stroke="#3E8B4A" stroke-width="1.1"/></g>
+  <text x="389" y="440" text-anchor="middle" font-weight="bold">Gap Analysis</text>
+  <text x="389" y="455" text-anchor="middle" font-size="10">skill coverage</text>
+  <text x="389" y="466" text-anchor="middle" font-size="10">priorities</text>
+
+  <g filter="url(#sh)"><rect x="463" y="420" width="128" height="50" rx="6" ry="6" fill="#B8E5BE" stroke="#3E8B4A" stroke-width="1.1"/></g>
+  <text x="527" y="440" text-anchor="middle" font-weight="bold">Roadmap Service</text>
+  <text x="527" y="455" text-anchor="middle" font-size="10">learning plans</text>
+  <text x="527" y="466" text-anchor="middle" font-size="10">step toggling</text>
+
+  <g filter="url(#sh)"><rect x="601" y="420" width="128" height="50" rx="6" ry="6" fill="#B8E5BE" stroke="#3E8B4A" stroke-width="1.1"/></g>
+  <text x="665" y="440" text-anchor="middle" font-weight="bold">Interview Service</text>
+  <text x="665" y="455" text-anchor="middle" font-size="10">voice sessions</text>
+  <text x="665" y="466" text-anchor="middle" font-size="10">delivery scoring</text>
+
+  <g filter="url(#sh)"><rect x="739" y="420" width="138" height="50" rx="6" ry="6" fill="#B8E5BE" stroke="#3E8B4A" stroke-width="1.1"/></g>
+  <text x="808" y="440" text-anchor="middle" font-weight="bold">Report Service</text>
+  <text x="808" y="455" text-anchor="middle" font-size="10">PDF builder (reportlab)</text>
+  <text x="808" y="466" text-anchor="middle" font-size="10">8-section snapshot</text>
+
+  <!-- Row 3: Numerology (isolated) + Admin + Catalog -->
+  <g filter="url(#sh)"><rect x="325" y="480" width="200" height="50" rx="6" ry="6" fill="#F5D5E5" stroke="#9B3F7A" stroke-width="1.3" stroke-dasharray="5 3"/></g>
+  <text x="425" y="500" text-anchor="middle" font-weight="bold">Numerology Service (ISOLATED)</text>
+  <text x="425" y="515" text-anchor="middle" font-size="10">Five numbers · reflection</text>
+  <text x="425" y="526" text-anchor="middle" font-size="10">traditional/entertainment only</text>
+
+  <g filter="url(#sh)"><rect x="535" y="480" width="150" height="50" rx="6" ry="6" fill="#B8E5BE" stroke="#3E8B4A" stroke-width="1.1"/></g>
+  <text x="610" y="500" text-anchor="middle" font-weight="bold">Catalog (public)</text>
+  <text x="610" y="515" text-anchor="middle" font-size="10">careers · skills · fields</text>
+  <text x="610" y="526" text-anchor="middle" font-size="10">59 careers · 55 skills</text>
+
+  <g filter="url(#sh)"><rect x="695" y="480" width="182" height="50" rx="6" ry="6" fill="#B8E5BE" stroke="#3E8B4A" stroke-width="1.1"/></g>
+  <text x="786" y="500" text-anchor="middle" font-weight="bold">Admin Service</text>
+  <text x="786" y="515" text-anchor="middle" font-size="10">user mgmt · catalog CRUD</text>
+  <text x="786" y="526" text-anchor="middle" font-size="10">admin_required guard</text>
+
+  <!-- Cross-cutting at bottom of service layer -->
+  <g filter="url(#sh)"><rect x="325" y="538" width="552" height="24" rx="4" ry="4" fill="#FFF2CC" stroke="#B5A33B" stroke-width="1.1"/></g>
+  <text x="601" y="554" text-anchor="middle" font-size="10">Cross-cutting: pydantic validation · error envelope · security headers · request-id tracing</text>
+
+  <!-- Arrow down to data -->
+  <line x1="600" y1="572" x2="600" y2="605" stroke="#000000" stroke-width="1.3" marker-end="url(#arr)"/>
+  <text x="615" y="595" font-size="10">PyMongo (TLS)</text>
+
+  <!-- ===================== DATA LAYER ===================== -->
+  <g filter="url(#sh)">
+    <rect x="310" y="610" width="580" height="155" rx="8" ry="8" fill="#E2D1F0" stroke="#7E4FA8" stroke-width="1.3"/>
+  </g>
+  <text x="600" y="630" text-anchor="middle" font-weight="bold">Data Storage Layer (MongoDB Atlas - Cloud)</text>
+
+  <!-- Collections row 1 -->
+  <g filter="url(#sh)"><rect x="325" y="645" width="128" height="42" rx="5" ry="5" fill="#D2B8E8" stroke="#7E4FA8" stroke-width="1.1"/></g>
+  <text x="389" y="663" text-anchor="middle" font-weight="bold">Identity</text>
+  <text x="389" y="679" text-anchor="middle" font-size="9.5">users · refresh_tokens</text>
+
+  <g filter="url(#sh)"><rect x="463" y="645" width="128" height="42" rx="5" ry="5" fill="#D2B8E8" stroke="#7E4FA8" stroke-width="1.1"/></g>
+  <text x="527" y="663" text-anchor="middle" font-weight="bold">Assessments</text>
+  <text x="527" y="679" text-anchor="middle" font-size="9.5">assessments · results</text>
+
+  <g filter="url(#sh)"><rect x="601" y="645" width="128" height="42" rx="5" ry="5" fill="#D2B8E8" stroke="#7E4FA8" stroke-width="1.1"/></g>
+  <text x="665" y="663" text-anchor="middle" font-weight="bold">Recommendations</text>
+  <text x="665" y="679" text-anchor="middle" font-size="9.5">cached ranked lists</text>
+
+  <g filter="url(#sh)"><rect x="739" y="645" width="138" height="42" rx="5" ry="5" fill="#D2B8E8" stroke="#7E4FA8" stroke-width="1.1"/></g>
+  <text x="808" y="663" text-anchor="middle" font-weight="bold">Learning Plans</text>
+  <text x="808" y="679" text-anchor="middle" font-size="9.5">roadmaps · gap data</text>
+
+  <!-- Collections row 2 -->
+  <g filter="url(#sh)"><rect x="325" y="695" width="128" height="42" rx="5" ry="5" fill="#D2B8E8" stroke="#7E4FA8" stroke-width="1.1"/></g>
+  <text x="389" y="713" text-anchor="middle" font-weight="bold">Interviews</text>
+  <text x="389" y="729" text-anchor="middle" font-size="9.5">transcripts · scores</text>
+
+  <g filter="url(#sh)"><rect x="463" y="695" width="128" height="42" rx="5" ry="5" fill="#D2B8E8" stroke="#7E4FA8" stroke-width="1.1"/></g>
+  <text x="527" y="713" text-anchor="middle" font-weight="bold">Reports</text>
+  <text x="527" y="729" text-anchor="middle" font-size="9.5">PDF bytes</text>
+
+  <g filter="url(#sh)"><rect x="601" y="695" width="128" height="42" rx="5" ry="5" fill="#F5D5E5" stroke="#9B3F7A" stroke-width="1.1" stroke-dasharray="4 3"/></g>
+  <text x="665" y="713" text-anchor="middle" font-weight="bold">Numerology</text>
+  <text x="665" y="729" text-anchor="middle" font-size="9.5">isolated collection</text>
+
+  <g filter="url(#sh)"><rect x="739" y="695" width="138" height="42" rx="5" ry="5" fill="#D2B8E8" stroke="#7E4FA8" stroke-width="1.1"/></g>
+  <text x="808" y="713" text-anchor="middle" font-weight="bold">Reference Data</text>
+  <text x="808" y="729" text-anchor="middle" font-size="9.5">careers · skills · Qs</text>
+
+  <!-- TTL note -->
+  <text x="600" y="755" text-anchor="middle" font-size="10" font-style="italic">TTL indexes on refresh_tokens &amp; password_resets · unique indexes for integrity</text>
+
+  <!-- ===================== RIGHT SIDEBAR: Observability ===================== -->
+  <g filter="url(#sh)">
+    <rect x="980" y="180" width="200" height="300" rx="8" ry="8" fill="#ECECEC" stroke="#8A8A8A" stroke-width="1.3"/>
+  </g>
+  <text x="1080" y="200" text-anchor="middle" font-weight="bold">Observability &amp;</text>
+  <text x="1080" y="215" text-anchor="middle" font-weight="bold">Security</text>
+
+  <g filter="url(#sh)">
+    <rect x="1000" y="230" width="160" height="50" rx="5" ry="5" fill="#B8E5BE" stroke="#3E8B4A" stroke-width="1.2"/>
+  </g>
+  <text x="1080" y="250" text-anchor="middle" font-weight="bold">Logging</text>
+  <text x="1080" y="265" text-anchor="middle" font-size="10">Python logging</text>
+  <text x="1080" y="278" text-anchor="middle" font-size="10">INFO / WARNING / ERROR</text>
+
+  <g filter="url(#sh)">
+    <rect x="1000" y="292" width="160" height="50" rx="5" ry="5" fill="#B8E5BE" stroke="#3E8B4A" stroke-width="1.2"/>
+  </g>
+  <text x="1080" y="312" text-anchor="middle" font-weight="bold">Health Monitoring</text>
+  <text x="1080" y="327" text-anchor="middle" font-size="10">/api/health endpoint</text>
+  <text x="1080" y="340" text-anchor="middle" font-size="10">DB probe</text>
+
+  <g filter="url(#sh)">
+    <rect x="1000" y="354" width="160" height="50" rx="5" ry="5" fill="#B8E5BE" stroke="#3E8B4A" stroke-width="1.2"/>
+  </g>
+  <text x="1080" y="374" text-anchor="middle" font-weight="bold">Request Tracing</text>
+  <text x="1080" y="389" text-anchor="middle" font-size="10">X-Request-Id header</text>
+  <text x="1080" y="402" text-anchor="middle" font-size="10">per-request UUID</text>
+
+  <g filter="url(#sh)">
+    <rect x="1000" y="416" width="160" height="50" rx="5" ry="5" fill="#B8E5BE" stroke="#3E8B4A" stroke-width="1.2"/>
+  </g>
+  <text x="1080" y="436" text-anchor="middle" font-weight="bold">Security Headers</text>
+  <text x="1080" y="451" text-anchor="middle" font-size="10">nosniff · X-Frame</text>
+  <text x="1080" y="464" text-anchor="middle" font-size="10">no-referrer · no-store</text>
+
+  <!-- ===================== EXTERNAL APIs ===================== -->
+  <g filter="url(#sh)">
+    <rect x="980" y="500" width="200" height="130" rx="8" ry="8" fill="#FCE4D6" stroke="#B5663E" stroke-width="1.3"/>
+  </g>
+  <text x="1080" y="518" text-anchor="middle" font-weight="bold">External Services</text>
+
+  <g filter="url(#sh)">
+    <rect x="1000" y="530" width="160" height="42" rx="5" ry="5" fill="#FFE5CC" stroke="#B57A3C" stroke-width="1.2"/>
+  </g>
+  <text x="1080" y="548" text-anchor="middle" font-weight="bold">Web Speech API</text>
+  <text x="1080" y="562" text-anchor="middle" font-size="10">Chrome browser STT</text>
+
+  <g filter="url(#sh)">
+    <rect x="1000" y="582" width="160" height="42" rx="5" ry="5" fill="#FFE5CC" stroke="#B57A3C" stroke-width="1.2"/>
+  </g>
+  <text x="1080" y="600" text-anchor="middle" font-weight="bold">SMTP (optional)</text>
+  <text x="1080" y="614" text-anchor="middle" font-size="10">password reset email</text>
+
+  <!-- Dotted line from Web Speech to client -->
+  <line x1="1000" y1="551" x2="700" y2="140" stroke="#A04848" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#arr)"/>
+
+  <!-- Side arrows from DevOps to API Gateway -->
+  <line x1="220" y1="216" x2="410" y2="216" stroke="#000000" stroke-width="1" stroke-dasharray="3 3" marker-end="url(#arr)"/>
+  <text x="305" y="210" text-anchor="middle" font-size="9" font-style="italic">deploy</text>
+
+  <!-- Side arrows from service/observability to API -->
+  <line x1="980" y1="216" x2="790" y2="216" stroke="#000000" stroke-width="1" stroke-dasharray="3 3" marker-end="url(#arr)"/>
+  <text x="885" y="210" text-anchor="middle" font-size="9" font-style="italic">monitor</text>
+
+  <!-- ===================== LEGEND ===================== -->
+  <g filter="url(#sh)">
+    <rect x="980" y="645" width="200" height="140" rx="8" ry="8" fill="#F8F8F8" stroke="#707070" stroke-width="1.3"/>
+  </g>
+  <text x="1080" y="662" text-anchor="middle" font-weight="bold">LEGEND</text>
+
+  <rect x="995" y="672" width="18" height="12" fill="#B4D9FF" stroke="#4A7CB0"/><text x="1018" y="682">Client Layer</text>
+  <rect x="995" y="689" width="18" height="12" fill="#CFF0E5" stroke="#3E8B7C"/><text x="1018" y="699">API Gateway</text>
+  <rect x="995" y="706" width="18" height="12" fill="#B8E5BE" stroke="#3E8B4A"/><text x="1018" y="716">Services / Monitoring</text>
+  <rect x="995" y="723" width="18" height="12" fill="#D2B8E8" stroke="#7E4FA8"/><text x="1018" y="733">Data Storage</text>
+  <rect x="995" y="740" width="18" height="12" fill="#FFE5CC" stroke="#B57A3C"/><text x="1018" y="750">Infrastructure / External</text>
+  <rect x="995" y="757" width="18" height="12" fill="#F5D5E5" stroke="#9B3F7A" stroke-dasharray="3 2"/><text x="1018" y="767">Isolated module</text>
+
+  <!-- Figure caption -->
+  <text x="600" y="800" text-anchor="middle" font-weight="bold">Figure 4.1 - CareerIQ System Architecture</text>
+</svg>

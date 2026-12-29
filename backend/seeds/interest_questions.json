@@ -1,0 +1,152 @@
+[
+  {
+    "code": "R",
+    "text": "I enjoy building or repairing things with my hands.",
+    "id": "i01"
+  },
+  {
+    "code": "R",
+    "text": "I like working with tools, machines or equipment.",
+    "id": "i02"
+  },
+  {
+    "code": "R",
+    "text": "I would enjoy working outdoors or in a workshop.",
+    "id": "i03"
+  },
+  {
+    "code": "R",
+    "text": "I like understanding how devices and machines work.",
+    "id": "i04"
+  },
+  {
+    "code": "R",
+    "text": "I prefer practical, hands-on work to desk work.",
+    "id": "i05"
+  },
+  {
+    "code": "I",
+    "text": "I enjoy solving complex problems and puzzles.",
+    "id": "i06"
+  },
+  {
+    "code": "I",
+    "text": "I like researching topics in depth.",
+    "id": "i07"
+  },
+  {
+    "code": "I",
+    "text": "I am curious about how science and technology work.",
+    "id": "i08"
+  },
+  {
+    "code": "I",
+    "text": "I enjoy analyzing data to find patterns.",
+    "id": "i09"
+  },
+  {
+    "code": "I",
+    "text": "I like learning theories and testing ideas.",
+    "id": "i10"
+  },
+  {
+    "code": "A",
+    "text": "I enjoy creating art, music, writing or design.",
+    "id": "i11"
+  },
+  {
+    "code": "A",
+    "text": "I like expressing ideas in original ways.",
+    "id": "i12"
+  },
+  {
+    "code": "A",
+    "text": "I prefer work without rigid rules.",
+    "id": "i13"
+  },
+  {
+    "code": "A",
+    "text": "I notice style, color and aesthetics.",
+    "id": "i14"
+  },
+  {
+    "code": "A",
+    "text": "I enjoy imagining new concepts and stories.",
+    "id": "i15"
+  },
+  {
+    "code": "S",
+    "text": "I enjoy helping and teaching other people.",
+    "id": "i16"
+  },
+  {
+    "code": "S",
+    "text": "I like listening to people and supporting them.",
+    "id": "i17"
+  },
+  {
+    "code": "S",
+    "text": "I would enjoy working in health, education or community service.",
+    "id": "i18"
+  },
+  {
+    "code": "S",
+    "text": "I am good at working in teams and cooperating.",
+    "id": "i19"
+  },
+  {
+    "code": "S",
+    "text": "I find meaning in improving others' lives.",
+    "id": "i20"
+  },
+  {
+    "code": "E",
+    "text": "I enjoy persuading and leading others.",
+    "id": "i21"
+  },
+  {
+    "code": "E",
+    "text": "I like taking risks to reach a goal.",
+    "id": "i22"
+  },
+  {
+    "code": "E",
+    "text": "I am interested in starting or running a business.",
+    "id": "i23"
+  },
+  {
+    "code": "E",
+    "text": "I enjoy negotiating and selling ideas.",
+    "id": "i24"
+  },
+  {
+    "code": "E",
+    "text": "I like being responsible for results.",
+    "id": "i25"
+  },
+  {
+    "code": "C",
+    "text": "I like organizing information and keeping accurate records.",
+    "id": "i26"
+  },
+  {
+    "code": "C",
+    "text": "I prefer clear rules and defined procedures.",
+    "id": "i27"
+  },
+  {
+    "code": "C",
+    "text": "I enjoy working with numbers and spreadsheets.",
+    "id": "i28"
+  },
+  {
+    "code": "C",
+    "text": "I pay attention to accuracy and detail.",
+    "id": "i29"
+  },
+  {
+    "code": "C",
+    "text": "I like tasks that are structured and predictable.",
+    "id": "i30"
+  }
+]

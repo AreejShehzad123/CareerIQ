@@ -1,0 +1,12 @@
+[
+  {"id": "active-5", "group": "habit", "title": "Show up 5 days", "description": "Use CareerIQ on 5 different days this week", "icon": "local_fire_department", "route": "/", "metric": "active_days", "target": 5},
+  {"id": "study-120", "group": "habit", "title": "Study for 2 hours", "description": "Log 120 minutes with the study timer", "icon": "timer", "route": "/study", "metric": "study_minutes", "target": 120},
+  {"id": "sessions-4", "group": "habit", "title": "Finish 4 study sessions", "description": "Complete 4 sessions with the study timer", "icon": "menu_book", "route": "/study", "metric": "study_sessions", "target": 4},
+  {"id": "interview-1", "group": "practice", "title": "Do a mock interview", "description": "Complete one mock interview", "icon": "record_voice_over", "route": "/interview", "metric": "interviews", "target": 1},
+  {"id": "roadmap-3", "group": "practice", "title": "Climb 3 roadmap steps", "description": "Complete 3 steps of a learning roadmap", "icon": "stairs", "route": "/roadmap", "metric": "roadmap_steps", "target": 3},
+  {"id": "coach-5", "group": "practice", "title": "Ask your career coach", "description": "Send 5 messages to the Career Coach", "icon": "forum", "route": "/coach", "metric": "coach_messages", "target": 5},
+  {"id": "tips-3", "group": "explore", "title": "Save 3 tips", "description": "Save 3 tips you like from the Daily Digest", "icon": "bookmark", "route": "/digest", "metric": "tips_saved", "target": 3},
+  {"id": "mentors-2", "group": "explore", "title": "Look up 2 mentors", "description": "Open the LinkedIn page of 2 mentors", "icon": "handshake", "route": "/mentors", "metric": "mentor_views", "target": 2},
+  {"id": "explore-2", "group": "explore", "title": "Explore your options", "description": "Visit the Scholarships and Universities pages", "icon": "school", "route": "/scholarships", "metric": "explorer_pages", "target": 2},
+  {"id": "certification-1", "group": "explore", "title": "Plan a certification", "description": "Add or update a certification on your list", "icon": "verified", "route": "/certifications", "metric": "certifications_updated", "target": 1}
+]

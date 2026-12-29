@@ -1,0 +1,159 @@
+{
+  "intents": [
+    {
+      "intent": "greeting",
+      "keywords": ["hi", "hello", "hey", "salam", "assalam", "aoa", "good morning", "good evening"],
+      "responses": [
+        "Hi there! I'm CareerIQ Coach, your personal career advisor. I can help you with career choices, skill planning, interview prep, scholarships and more. What's on your mind today?",
+        "Hello! Great to see you here. I'm here to help you plan your career journey — just tell me what you're thinking about.",
+        "Salam! I'm your career coach. Ask me anything — from choosing a career to preparing for interviews to finding scholarships."
+      ]
+    },
+    {
+      "intent": "career_choice",
+      "keywords": ["which career", "what career", "choose career", "pick career", "best career", "suitable career", "career for me", "confused career"],
+      "responses": [
+        "Great question! The best careers usually sit at the intersection of three things: what you're good at (skills), what you enjoy (interests), and what the market needs (demand). Have you completed your three assessments yet? They'll give me the data to recommend real careers for you.",
+        "Choosing a career isn't about picking the 'best' one — it's about finding what fits YOU. Complete the Personality, Skills, and Interests assessments, and I can show you 59 ranked careers with explanations.",
+        "Here's my advice: don't chase trends. Instead, take the three assessments — they'll match you to careers that fit your personality (MBTI), skills, and interests (RIASEC). Then we can narrow it down together."
+      ]
+    },
+    {
+      "intent": "skills_gap",
+      "keywords": ["skills gap", "skill gap", "what skills", "missing skills", "learn skills", "which skills", "improve skills"],
+      "responses": [
+        "Check the Skill Gaps section! Pick any career and I'll show you exactly which skills you're missing compared to what that role needs. Then the Learning Roadmap builds a step-by-step plan to close those gaps.",
+        "Skill gaps are normal — everyone has them! The key is knowing WHICH ones to close first. Go to 'Skill gaps' → select your target career → you'll see a priority list. Focus on the top 3 gaps first.",
+        "Right question! Here's the process: pick your top career match, see the gap breakdown, then let me help build a roadmap with specific resources (free courses, projects, etc.)."
+      ]
+    },
+    {
+      "intent": "interview_prep",
+      "keywords": ["interview", "interview prep", "mock interview", "how to interview", "interview tips", "prepare interview"],
+      "responses": [
+        "Interview prep is huge! Try the Mock Interview feature — it uses voice recognition to simulate a real interview and scores you on both DELIVERY (pace, clarity, filler words) and CONTENT (keyword coverage). Do 3-5 sessions to see major improvement.",
+        "Top 3 tips: 1) Practice out loud, not in your head. 2) Use the STAR method for behavioral questions (Situation, Task, Action, Result). 3) Research the company's recent news. Also try our Voice Mock Interview for scored feedback!",
+        "Interview success = Preparation + Presence. Prepare: research the company, practice 10 common questions out loud. Presence: slow down your speech, maintain eye contact, don't fidget. Our Mock Interview tool scores both delivery and content — give it a shot!"
+      ]
+    },
+    {
+      "intent": "salary",
+      "keywords": ["salary", "pay", "earn", "income", "how much", "package", "ctc", "lpa", "paisa"],
+      "responses": [
+        "Check out the Market Insights section! It has estimated salary ranges for 10 careers in Pakistan — entry-level, mid-level, and senior salaries. AI/ML Engineers top the list at PKR 110K entry → 650K senior. International salaries are also shown.",
+        "Pakistani tech salaries in 2026: Entry-level ~PKR 55-110K, Mid-level ~PKR 150-320K, Senior ~PKR 350K-650K. Remote jobs pay in USD (often 3-5x higher). See Market Insights for role-by-role breakdown.",
+        "Great question. Salary depends on: 1) Role (AI pays most), 2) Experience (10x difference entry→senior), 3) Location (Karachi/Lahore/Islamabad highest), 4) Remote work (USD pay). Check Market Insights for specific numbers by career."
+      ]
+    },
+    {
+      "intent": "scholarship",
+      "keywords": ["scholarship", "funding", "financial aid", "free study", "fully funded", "study abroad"],
+      "responses": [
+        "The Scholarships Explorer has 25 scholarships — fully funded options for Pakistani students! Top picks: Fulbright (USA), Chevening (UK), DAAD (Germany), MEXT (Japan), HEC Overseas. Local: LUMS NOP, IBA NTHP, PEEF. Filter by level + country.",
+        "For fully-funded undergrad in Pakistan: LUMS NOP, IBA NTHP, Ehsaas, PEEF (Punjab), SEEF (Sindh), KPEEF (KP). For abroad: Fulbright, Türkiye Bursları, CSC China, KGSP Korea. Scholarships Explorer has deadlines + eligibility.",
+        "Scholarship hunting tip: Apply to 8-10 scholarships, not 1-2. Even strong candidates get rejected sometimes. Check the Scholarships Explorer — filter by your education level + country + fully-funded only. Deadlines are usually 3-6 months before intake."
+      ]
+    },
+    {
+      "intent": "university",
+      "keywords": ["university", "uni", "college", "where study", "which university", "best university"],
+      "responses": [
+        "Check the University Finder! 30 Pakistani universities with programs, fees, admission tests and sector. Top-ranked: NUST, LUMS, FAST, GIKI, COMSATS, Quaid-i-Azam, Punjab University. Filter by province + sector + program.",
+        "Choosing a university depends on: 1) Field (NUST for engineering, LUMS for business/CS, AKU for medical, NCA for arts), 2) Fees (public cheaper, private more facilities), 3) Location (home vs hostel), 4) Entry test readiness. University Finder has all the details.",
+        "Rankings aren't everything! Factors to weigh: program quality (ask current students), job placement rate, alumni network, campus culture, cost. The University Finder shows fee ranges + admission tests — compare 3-4 before deciding."
+      ]
+    },
+    {
+      "intent": "personality_test",
+      "keywords": ["personality", "mbti", "introvert", "extrovert", "personality type"],
+      "responses": [
+        "The Personality Assessment uses an MBTI-inspired 40-question test. Takes ~15 minutes and gives you a 4-letter type (like ENTP or INFJ) + score breakdown. Your type influences which careers fit — introverts often excel in deep-focus work, extroverts in people-facing roles.",
+        "There's no 'best' personality type — just different strengths! INTJs make great engineers/strategists, ENFPs thrive in marketing/HR, ISTPs love hands-on work. Take the test to see yours, then I'll explain which careers typically fit.",
+        "Personality is just ONE factor. Our recommender weights personality at 25% (not 100%). Someone with INTP personality but strong People skills might still love product management. Take the assessment — it's eye-opening!"
+      ]
+    },
+    {
+      "intent": "riasec",
+      "keywords": ["riasec", "interests", "interest test", "what i like", "hobbies career"],
+      "responses": [
+        "RIASEC stands for Realistic, Investigative, Artistic, Social, Enterprising, Conventional — six interest types. Our Interests Assessment maps your preferences across all six. Most people are a mix (like 'IAS' = Investigator + Artist + Social).",
+        "Why RIASEC matters: careers that match your interest profile feel natural, not forced. If you're high on Artistic + Enterprising, consider marketing/design. High on Investigative + Realistic? Engineering/science. Take the assessment!",
+        "Interests ≠ hobbies. A person who loves video games (hobby) may or may not want to be a game developer (career). RIASEC digs deeper — it measures WORK preferences, not entertainment preferences."
+      ]
+    },
+    {
+      "intent": "roadmap",
+      "keywords": ["roadmap", "learning path", "how to learn", "study plan", "learn programming", "learn coding"],
+      "responses": [
+        "Learning Roadmaps are built from your Skill Gaps. Pick a target career → the system identifies missing skills → builds a stepped roadmap with concrete tasks (watch course, build project, complete tutorial). Track your progress by ticking steps off.",
+        "Best way to learn tech: 1) Pick ONE career (don't jump around), 2) Follow the roadmap (don't skip fundamentals), 3) Build 3 projects for portfolio, 4) Apply for internships in parallel. Your Roadmap section has this all mapped.",
+        "Learning without a plan = confusion. The Roadmap section builds YOUR plan based on YOUR gaps. Resources per step include free YouTube, Coursera, documentation, project ideas. Mark steps complete as you finish them."
+      ]
+    },
+    {
+      "intent": "internship",
+      "keywords": ["internship", "intern", "job", "placement", "experience", "first job"],
+      "responses": [
+        "Check the Internship Board! We have 25+ internships from Pakistani companies (Systems, 10Pearls, Netsol, Daraz, Careem) + remote international ones. Filter by field + duration. Apply early (3-4 months before start date).",
+        "Internship strategy: Apply to 15-20 places, not 2-3. Customize your resume for each. For tech: have a GitHub with 3+ projects. For business: have internships at 2+ places before graduation. Check Internship Board for current openings.",
+        "Pakistani tech companies hire interns year-round: Systems Limited, 10Pearls, Netsol, VentureDive, Afiniti, Careem. For design/marketing: Ogilvy, Daraz, foodpanda, Jazz. Internship Board has 25+ listings."
+      ]
+    },
+    {
+      "intent": "ai_ml",
+      "keywords": ["ai", "machine learning", "ml", "artificial intelligence", "data science", "deep learning", "neural"],
+      "responses": [
+        "AI/ML is HUGE right now — the fastest-growing career in our Market Insights estimates. Entry salaries PKR 110K, Senior PKR 650K+. Learning path: Python → ML basics (sklearn) → Deep Learning (PyTorch/TensorFlow) → LLMs + MLOps. Check Market Insights for employers.",
+        "AI/ML Engineer requirements: Strong Python, Math (linear algebra + stats), one deep learning framework (PyTorch recommended), MLOps (Docker, cloud deployment), and a portfolio with 3+ real ML projects. Pakistani companies hiring: Afiniti, Motive, Tkxel, CureMD, FICO.",
+        "Hot AI skills in 2026: LLMs (GPT/Claude APIs), RAG systems, vector databases, LangChain, Hugging Face, prompt engineering, MLOps on Kubernetes. Add these to your roadmap. Jobs available in both Pakistan and remote US/EU."
+      ]
+    },
+    {
+      "intent": "programming",
+      "keywords": ["programming", "coding", "developer", "software engineer", "learn code", "which language", "python", "javascript"],
+      "responses": [
+        "Great choice! Pakistan has 18,500+ software engineer openings. Learning path: 1) ONE language (Python for beginners, JavaScript for web), 2) Data structures + algorithms, 3) One framework (React for web, Django/Flask for backend), 4) Git + databases, 5) Build 3-5 projects.",
+        "Which language first? Depends on goals: Python (easiest, great for AI/data), JavaScript (web + mobile + backend), Java (enterprise + Android), C++ (systems + game dev). Starting out? Python is forgiving and powerful.",
+        "Timeline to junior dev job: Dedicated learning 4-8 months. Must-haves: 3-5 solid projects on GitHub, basic algorithms knowledge, one framework deeply understood. Top hiring companies: Systems Limited, 10Pearls, Netsol, VentureDive, Afiniti."
+      ]
+    },
+    {
+      "intent": "overwhelmed",
+      "keywords": ["confused", "overwhelmed", "lost", "don't know", "stuck", "help me", "stressed", "anxious"],
+      "responses": [
+        "Take a breath. Feeling confused about your career is NORMAL — it means you care about getting it right. Let's break it down: What's the first step you've thought about but haven't done? Even completing ONE assessment gives you clarity.",
+        "I hear you. Career overwhelm is real. Here's the smallest next step: Complete just the Personality assessment today (15 min). Tomorrow, the Skills one. That's it. Don't try to figure everything out at once.",
+        "You're not behind. Everyone figures this out at their own pace. Start with the Personality assessment — it's self-contained and gives immediate insights. We'll figure out the rest together, step by step."
+      ]
+    },
+    {
+      "intent": "thanks",
+      "keywords": ["thank", "thanks", "shukriya", "shukria", "appreciate", "helpful"],
+      "responses": [
+        "You're welcome! Remember, I'm here whenever you need to think through a career decision. Good luck! 🌟",
+        "Glad to help! Keep making progress — small steps compound into big outcomes. Come back anytime.",
+        "Happy to help! Bookmark your progress — completed assessments, chosen career, roadmap steps. Consistency beats intensity. 💪"
+      ]
+    },
+    {
+      "intent": "default",
+      "keywords": [],
+      "responses": [
+        "Interesting question! I can help you with: 🎯 Choosing a career path • 📝 Skill gaps & roadmaps • 🎓 Scholarships • 🏛️ Universities • 💼 Internships • 📈 Salaries & market trends • 🎤 Interview prep. Which area interests you most?",
+        "I'd love to help with that. Could you rephrase it? Try asking about: career recommendations, interview prep, salaries in Pakistan, scholarships, university choices, skill learning, or anything career-related!",
+        "Hmm, let me think. I'm specifically trained on career guidance for Pakistani students. Ask me about: your three assessments, career matches, skill gaps, scholarships, universities, salaries, or interview prep. What would be most useful?"
+      ]
+    }
+  ],
+  "suggested_questions": [
+    "Which career suits me best?",
+    "How do I prepare for a software engineer interview?",
+    "What are the highest-paying careers in Pakistan right now?",
+    "I don't know what to study — help me decide.",
+    "What scholarships can I apply to?",
+    "How do I become an AI/ML engineer?",
+    "Should I choose public or private university?",
+    "What skills should I learn first?",
+    "How can I get my first internship?"
+  ]
+}

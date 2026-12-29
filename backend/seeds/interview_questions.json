@@ -1,0 +1,92 @@
+[
+  {
+    "id": "q01",
+    "category": "intro",
+    "text": "Tell me about yourself and what led you to your field of study."
+  },
+  {
+    "id": "q02",
+    "category": "intro",
+    "text": "Why are you interested in this career path?"
+  },
+  {
+    "id": "q03",
+    "category": "behavioral",
+    "text": "Describe a time you worked in a team and faced a disagreement. How did you handle it?"
+  },
+  {
+    "id": "q04",
+    "category": "behavioral",
+    "text": "Tell me about a time you failed at something. What did you learn?"
+  },
+  {
+    "id": "q05",
+    "category": "behavioral",
+    "text": "Describe a situation where you had to meet a tight deadline. What did you do?"
+  },
+  {
+    "id": "q06",
+    "category": "behavioral",
+    "text": "Give an example of a time you took the lead on a project or task."
+  },
+  {
+    "id": "q07",
+    "category": "problem_solving",
+    "text": "Describe a difficult problem you solved. Walk me through your thinking."
+  },
+  {
+    "id": "q08",
+    "category": "problem_solving",
+    "text": "How do you approach learning a completely new skill or tool?"
+  },
+  {
+    "id": "q09",
+    "category": "communication",
+    "text": "Explain a technical or complex idea from your studies as if to a beginner."
+  },
+  {
+    "id": "q10",
+    "category": "communication",
+    "text": "Tell me about a time you had to persuade someone to see things your way."
+  },
+  {
+    "id": "q11",
+    "category": "motivation",
+    "text": "What are your greatest strengths, and how have they helped you?"
+  },
+  {
+    "id": "q12",
+    "category": "motivation",
+    "text": "What is one weakness you are working on, and what are you doing about it?"
+  },
+  {
+    "id": "q13",
+    "category": "motivation",
+    "text": "Where do you see yourself in five years?"
+  },
+  {
+    "id": "q14",
+    "category": "motivation",
+    "text": "What kind of work environment helps you do your best work?"
+  },
+  {
+    "id": "q15",
+    "category": "adaptability",
+    "text": "Tell me about a time you had to adapt to a big change."
+  },
+  {
+    "id": "q16",
+    "category": "adaptability",
+    "text": "How do you handle pressure or stressful situations?"
+  },
+  {
+    "id": "q17",
+    "category": "ethics",
+    "text": "Describe a time you faced a difficult ethical choice. What did you decide?"
+  },
+  {
+    "id": "q18",
+    "category": "closing",
+    "text": "Why should an employer choose you over other candidates?"
+  }
+]

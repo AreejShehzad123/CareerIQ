@@ -1,0 +1,332 @@
+[
+  {
+    "id": "programming",
+    "name": "Programming fundamentals",
+    "type": "technical",
+    "category": "Software"
+  },
+  {
+    "id": "python",
+    "name": "Python",
+    "type": "technical",
+    "category": "Software"
+  },
+  {
+    "id": "web_dev",
+    "name": "Web development",
+    "type": "technical",
+    "category": "Software"
+  },
+  {
+    "id": "mobile_dev",
+    "name": "Mobile app development",
+    "type": "technical",
+    "category": "Software"
+  },
+  {
+    "id": "software_testing",
+    "name": "Software testing and QA",
+    "type": "technical",
+    "category": "Software"
+  },
+  {
+    "id": "system_design",
+    "name": "System design",
+    "type": "technical",
+    "category": "Software"
+  },
+  {
+    "id": "databases",
+    "name": "SQL and databases",
+    "type": "technical",
+    "category": "Data"
+  },
+  {
+    "id": "data_analysis",
+    "name": "Data analysis",
+    "type": "technical",
+    "category": "Data"
+  },
+  {
+    "id": "statistics",
+    "name": "Statistics",
+    "type": "technical",
+    "category": "Data"
+  },
+  {
+    "id": "machine_learning",
+    "name": "Machine learning",
+    "type": "technical",
+    "category": "Data"
+  },
+  {
+    "id": "cloud",
+    "name": "Cloud computing",
+    "type": "technical",
+    "category": "Infrastructure"
+  },
+  {
+    "id": "devops",
+    "name": "DevOps and automation",
+    "type": "technical",
+    "category": "Infrastructure"
+  },
+  {
+    "id": "networking",
+    "name": "Computer networking",
+    "type": "technical",
+    "category": "Infrastructure"
+  },
+  {
+    "id": "cybersecurity",
+    "name": "Cybersecurity",
+    "type": "technical",
+    "category": "Infrastructure"
+  },
+  {
+    "id": "ui_design",
+    "name": "UI and UX design",
+    "type": "technical",
+    "category": "Design"
+  },
+  {
+    "id": "graphic_design",
+    "name": "Graphic design",
+    "type": "technical",
+    "category": "Design"
+  },
+  {
+    "id": "video_editing",
+    "name": "Video and audio editing",
+    "type": "technical",
+    "category": "Design"
+  },
+  {
+    "id": "content_writing",
+    "name": "Content and technical writing",
+    "type": "technical",
+    "category": "Communication"
+  },
+  {
+    "id": "digital_marketing",
+    "name": "Digital marketing",
+    "type": "technical",
+    "category": "Business"
+  },
+  {
+    "id": "seo",
+    "name": "SEO and analytics",
+    "type": "technical",
+    "category": "Business"
+  },
+  {
+    "id": "accounting",
+    "name": "Accounting",
+    "type": "technical",
+    "category": "Business"
+  },
+  {
+    "id": "finance",
+    "name": "Finance and investment",
+    "type": "technical",
+    "category": "Business"
+  },
+  {
+    "id": "economics",
+    "name": "Economics",
+    "type": "technical",
+    "category": "Business"
+  },
+  {
+    "id": "excel",
+    "name": "Spreadsheets and Excel",
+    "type": "technical",
+    "category": "Business"
+  },
+  {
+    "id": "project_management",
+    "name": "Project management",
+    "type": "technical",
+    "category": "Business"
+  },
+  {
+    "id": "business_analysis",
+    "name": "Business analysis",
+    "type": "technical",
+    "category": "Business"
+  },
+  {
+    "id": "sales",
+    "name": "Sales and customer relations",
+    "type": "technical",
+    "category": "Business"
+  },
+  {
+    "id": "supply_chain",
+    "name": "Supply chain and logistics",
+    "type": "technical",
+    "category": "Business"
+  },
+  {
+    "id": "hr_management",
+    "name": "Human resource management",
+    "type": "technical",
+    "category": "Business"
+  },
+  {
+    "id": "law_basics",
+    "name": "Legal knowledge",
+    "type": "technical",
+    "category": "Public and Legal"
+  },
+  {
+    "id": "research_methods",
+    "name": "Research methods",
+    "type": "technical",
+    "category": "Public and Legal"
+  },
+  {
+    "id": "teaching",
+    "name": "Teaching and instruction",
+    "type": "technical",
+    "category": "Education"
+  },
+  {
+    "id": "curriculum_design",
+    "name": "Curriculum design",
+    "type": "technical",
+    "category": "Education"
+  },
+  {
+    "id": "patient_care",
+    "name": "Patient care",
+    "type": "technical",
+    "category": "Healthcare"
+  },
+  {
+    "id": "clinical_knowledge",
+    "name": "Clinical and medical knowledge",
+    "type": "technical",
+    "category": "Healthcare"
+  },
+  {
+    "id": "pharmacology",
+    "name": "Pharmacology",
+    "type": "technical",
+    "category": "Healthcare"
+  },
+  {
+    "id": "lab_skills",
+    "name": "Laboratory skills",
+    "type": "technical",
+    "category": "Healthcare"
+  },
+  {
+    "id": "circuit_design",
+    "name": "Circuit and electrical design",
+    "type": "technical",
+    "category": "Engineering"
+  },
+  {
+    "id": "embedded",
+    "name": "Embedded systems",
+    "type": "technical",
+    "category": "Engineering"
+  },
+  {
+    "id": "mechanical_design",
+    "name": "Mechanical design",
+    "type": "technical",
+    "category": "Engineering"
+  },
+  {
+    "id": "cad",
+    "name": "CAD and drafting",
+    "type": "technical",
+    "category": "Engineering"
+  },
+  {
+    "id": "civil_design",
+    "name": "Structural and civil design",
+    "type": "technical",
+    "category": "Engineering"
+  },
+  {
+    "id": "construction_mgmt",
+    "name": "Construction management",
+    "type": "technical",
+    "category": "Engineering"
+  },
+  {
+    "id": "communication",
+    "name": "Communication",
+    "type": "soft",
+    "category": "Interpersonal"
+  },
+  {
+    "id": "public_speaking",
+    "name": "Public speaking",
+    "type": "soft",
+    "category": "Interpersonal"
+  },
+  {
+    "id": "teamwork",
+    "name": "Teamwork",
+    "type": "soft",
+    "category": "Interpersonal"
+  },
+  {
+    "id": "leadership",
+    "name": "Leadership",
+    "type": "soft",
+    "category": "Interpersonal"
+  },
+  {
+    "id": "negotiation",
+    "name": "Negotiation",
+    "type": "soft",
+    "category": "Interpersonal"
+  },
+  {
+    "id": "empathy",
+    "name": "Empathy",
+    "type": "soft",
+    "category": "Interpersonal"
+  },
+  {
+    "id": "problem_solving",
+    "name": "Problem solving",
+    "type": "soft",
+    "category": "Thinking"
+  },
+  {
+    "id": "critical_thinking",
+    "name": "Critical thinking",
+    "type": "soft",
+    "category": "Thinking"
+  },
+  {
+    "id": "creativity",
+    "name": "Creativity",
+    "type": "soft",
+    "category": "Thinking"
+  },
+  {
+    "id": "attention_to_detail",
+    "name": "Attention to detail",
+    "type": "soft",
+    "category": "Work style"
+  },
+  {
+    "id": "time_management",
+    "name": "Time management",
+    "type": "soft",
+    "category": "Work style"
+  },
+  {
+    "id": "adaptability",
+    "name": "Adaptability",
+    "type": "soft",
+    "category": "Work style"
+  }
+]

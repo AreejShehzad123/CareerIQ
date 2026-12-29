@@ -1,0 +1,2 @@
+# Only for backend/ml (training). The app itself runs without these.
+scikit-learn==1.10.0

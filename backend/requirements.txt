@@ -1,0 +1,17 @@
+# Versions below were the ones the test suite was run against.
+Flask==3.1.3
+flask-cors==6.0.5
+Flask-Limiter==4.1.1
+pymongo==4.19.0
+dnspython>=2.6          # needed for mongodb+srv:// (MongoDB Atlas) connection strings
+pydantic[email]==2.13.5
+argon2-cffi==25.1.0
+PyJWT==2.15.0
+python-dotenv==1.2.3
+requests>=2.32          # live internships (Himalayas API)
+waitress>=3.0           # production-grade server that works on Windows
+reportlab==5.0.1        # PDF reports (Phase 8)
+# testing
+pytest==9.1.1
+mongomock==4.3.0
+pypdf>=5                # reads the generated PDFs back

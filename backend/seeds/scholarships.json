@@ -1,0 +1,770 @@
+[
+  {
+    "slug": "hec-overseas-phd",
+    "name": "HEC Overseas Scholarship for PhD",
+    "provider": "Higher Education Commission (Pakistan)",
+    "level": "phd",
+    "country": "Multiple",
+    "regions": [
+      "US",
+      "UK",
+      "Germany",
+      "Australia",
+      "China"
+    ],
+    "funding_type": "full",
+    "amount_usd": 65000,
+    "deadline": "2028-03-15",
+    "fields": [
+      "engineering",
+      "medical",
+      "computer_science",
+      "social_sciences",
+      "natural_sciences"
+    ],
+    "eligibility": "Pakistani nationals with Master's degree (CGPA 3.0+) and GRE/IELTS. Age below 40.",
+    "benefits": [
+      "Full tuition fee",
+      "Monthly stipend ~$1800",
+      "Travel & settling allowance",
+      "Health insurance",
+      "Thesis & book allowance"
+    ],
+    "application_url": "https://hec.gov.pk/english/scholarshipsgrants",
+    "tags": [
+      "government",
+      "merit",
+      "fully-funded"
+    ]
+  },
+  {
+    "slug": "fulbright-pakistan",
+    "name": "Fulbright Masters & PhD Program",
+    "provider": "US Department of State / USEFP",
+    "level": "masters_phd",
+    "country": "United States",
+    "regions": [
+      "US"
+    ],
+    "funding_type": "full",
+    "amount_usd": 75000,
+    "deadline": "2027-06-15",
+    "fields": [
+      "any"
+    ],
+    "eligibility": "Pakistani passport holders. 16 years of education. Minimum GPA 3.0. TOEFL/IELTS required.",
+    "benefits": [
+      "Full tuition & fees",
+      "Monthly living stipend",
+      "J-1 visa sponsorship",
+      "Return airfare",
+      "Health insurance"
+    ],
+    "application_url": "https://www.usefp.org/scholarships/fulbright-degree.cfm",
+    "tags": [
+      "international",
+      "merit-based",
+      "fully-funded",
+      "prestige"
+    ]
+  },
+  {
+    "slug": "chevening-uk",
+    "name": "Chevening Scholarship",
+    "provider": "UK Foreign, Commonwealth & Development Office",
+    "level": "masters",
+    "country": "United Kingdom",
+    "regions": [
+      "UK"
+    ],
+    "funding_type": "full",
+    "amount_usd": 55000,
+    "deadline": "2027-11-05",
+    "fields": [
+      "any"
+    ],
+    "eligibility": "Pakistani nationals with 2 years work experience, Bachelor's degree, and UK university offer.",
+    "benefits": [
+      "Full tuition",
+      "Monthly stipend",
+      "Travel costs",
+      "Thesis grant",
+      "UK visa"
+    ],
+    "application_url": "https://www.chevening.org/scholarship/pakistan/",
+    "tags": [
+      "international",
+      "leadership",
+      "fully-funded"
+    ]
+  },
+  {
+    "slug": "daad-germany",
+    "name": "DAAD Masters Scholarship",
+    "provider": "German Academic Exchange Service",
+    "level": "masters",
+    "country": "Germany",
+    "regions": [
+      "Germany"
+    ],
+    "funding_type": "full",
+    "amount_usd": 20000,
+    "deadline": "2027-10-31",
+    "fields": [
+      "engineering",
+      "economics",
+      "development",
+      "environmental_sciences"
+    ],
+    "eligibility": "Pakistani Bachelor's graduates (CGPA 3.2+). 2 years work experience preferred.",
+    "benefits": [
+      "Monthly stipend €934",
+      "Travel allowance",
+      "Health & accident insurance",
+      "Study grant"
+    ],
+    "application_url": "https://www.daad.de/en/",
+    "tags": [
+      "international",
+      "need-cum-merit"
+    ]
+  },
+  {
+    "slug": "mext-japan",
+    "name": "MEXT (Monbukagakusho) Scholarship",
+    "provider": "Government of Japan",
+    "level": "undergraduate_masters_phd",
+    "country": "Japan",
+    "regions": [
+      "Japan"
+    ],
+    "funding_type": "full",
+    "amount_usd": 18000,
+    "deadline": "2027-06-30",
+    "fields": [
+      "any"
+    ],
+    "eligibility": "Pakistani nationals under 35. Strong academic record. Japanese language training provided.",
+    "benefits": [
+      "Full tuition",
+      "Monthly stipend ¥144,000",
+      "Round-trip airfare",
+      "No bond requirement"
+    ],
+    "application_url": "https://www.studyinjapan.go.jp/en/",
+    "tags": [
+      "international",
+      "government",
+      "fully-funded"
+    ]
+  },
+  {
+    "slug": "erasmus-mundus",
+    "name": "Erasmus Mundus Joint Masters",
+    "provider": "European Commission",
+    "level": "masters",
+    "country": "EU (Multiple)",
+    "regions": [
+      "EU"
+    ],
+    "funding_type": "full",
+    "amount_usd": 60000,
+    "deadline": "2028-01-15",
+    "fields": [
+      "any"
+    ],
+    "eligibility": "Bachelor's degree with high GPA. English proficiency. Programs run in 2+ EU countries.",
+    "benefits": [
+      "Full tuition for 2 years",
+      "€1,400/month stipend",
+      "Travel & installation allowance"
+    ],
+    "application_url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters-scholarships",
+    "tags": [
+      "international",
+      "multi-country",
+      "fully-funded"
+    ]
+  },
+  {
+    "slug": "australia-awards",
+    "name": "Australia Awards Scholarship",
+    "provider": "Australian Government",
+    "level": "masters_phd",
+    "country": "Australia",
+    "regions": [
+      "Australia"
+    ],
+    "funding_type": "full",
+    "amount_usd": 50000,
+    "deadline": "2027-06-30",
+    "fields": [
+      "health",
+      "education",
+      "agriculture",
+      "governance",
+      "infrastructure"
+    ],
+    "eligibility": "Pakistani citizens. 2 years work experience. Return to Pakistan for 2 years after study.",
+    "benefits": [
+      "Full tuition",
+      "Return air travel",
+      "Establishment allowance AUD 5,000",
+      "Health cover"
+    ],
+    "application_url": "https://www.australiaawardspakistan.org/",
+    "tags": [
+      "international",
+      "government",
+      "fully-funded"
+    ]
+  },
+  {
+    "slug": "commonwealth",
+    "name": "Commonwealth Masters Scholarship",
+    "provider": "Commonwealth Scholarship Commission (UK)",
+    "level": "masters",
+    "country": "United Kingdom",
+    "regions": [
+      "UK"
+    ],
+    "funding_type": "full",
+    "amount_usd": 55000,
+    "deadline": "2027-10-20",
+    "fields": [
+      "development",
+      "sustainability",
+      "technology",
+      "health"
+    ],
+    "eligibility": "Pakistani nationals. Bachelor's upper second class. Development focus required.",
+    "benefits": [
+      "Full tuition",
+      "Living allowance",
+      "Thesis grant",
+      "Return airfare"
+    ],
+    "application_url": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-masters-scholarships/",
+    "tags": [
+      "international",
+      "development",
+      "fully-funded"
+    ]
+  },
+  {
+    "slug": "turkiye-burslari",
+    "name": "Türkiye Bursları (Turkish Scholarship)",
+    "provider": "Government of Türkiye",
+    "level": "undergraduate_masters_phd",
+    "country": "Türkiye",
+    "regions": [
+      "Turkey"
+    ],
+    "funding_type": "full",
+    "amount_usd": 15000,
+    "deadline": "2028-02-20",
+    "fields": [
+      "any"
+    ],
+    "eligibility": "Pakistani nationals under 21 (UG), 30 (Masters), 35 (PhD). Strong academics.",
+    "benefits": [
+      "Tuition free",
+      "Monthly stipend ₺2,800-6,000",
+      "Dormitory accommodation",
+      "Flight tickets",
+      "Turkish course"
+    ],
+    "application_url": "https://www.turkiyeburslari.gov.tr/",
+    "tags": [
+      "international",
+      "government",
+      "fully-funded"
+    ]
+  },
+  {
+    "slug": "csc-china",
+    "name": "Chinese Government Scholarship (CSC)",
+    "provider": "China Scholarship Council",
+    "level": "undergraduate_masters_phd",
+    "country": "China",
+    "regions": [
+      "China"
+    ],
+    "funding_type": "full",
+    "amount_usd": 10000,
+    "deadline": "2027-06-15",
+    "fields": [
+      "engineering",
+      "medical",
+      "business",
+      "chinese_studies",
+      "ai"
+    ],
+    "eligibility": "Pakistani nationals. Strong academic profile. HSK (Chinese) or English program.",
+    "benefits": [
+      "Full tuition",
+      "Monthly stipend ¥2,500-3,500",
+      "Accommodation",
+      "Medical insurance"
+    ],
+    "application_url": "https://www.chinesescholarshipcouncil.com/",
+    "tags": [
+      "international",
+      "government",
+      "fully-funded"
+    ]
+  },
+  {
+    "slug": "kgsp-korea",
+    "name": "Korean Government Scholarship Program (KGSP)",
+    "provider": "Government of South Korea",
+    "level": "undergraduate_masters_phd",
+    "country": "South Korea",
+    "regions": [
+      "Korea"
+    ],
+    "funding_type": "full",
+    "amount_usd": 20000,
+    "deadline": "2028-03-01",
+    "fields": [
+      "technology",
+      "engineering",
+      "science",
+      "korean_studies"
+    ],
+    "eligibility": "Pakistani nationals under 25 (UG), 40 (PG). GPA 80%+.",
+    "benefits": [
+      "Full tuition",
+      "Monthly stipend ₩900,000",
+      "Korean language training 1 year",
+      "Airfare",
+      "Settlement allowance"
+    ],
+    "application_url": "https://www.studyinkorea.go.kr/",
+    "tags": [
+      "international",
+      "government",
+      "fully-funded"
+    ]
+  },
+  {
+    "slug": "lums-nop",
+    "name": "LUMS National Outreach Programme (NOP)",
+    "provider": "Lahore University of Management Sciences",
+    "level": "undergraduate",
+    "country": "Pakistan",
+    "regions": [
+      "Pakistan"
+    ],
+    "funding_type": "full",
+    "amount_usd": 12000,
+    "deadline": "2028-02-28",
+    "fields": [
+      "any"
+    ],
+    "eligibility": "Students from financially under-resourced backgrounds across Pakistan. High grades in intermediate.",
+    "benefits": [
+      "100% tuition + boarding",
+      "Monthly stipend",
+      "Books allowance",
+      "Laptop",
+      "Health cover"
+    ],
+    "application_url": "https://nop.lums.edu.pk/",
+    "tags": [
+      "local",
+      "need-based",
+      "fully-funded"
+    ]
+  },
+  {
+    "slug": "iba-nthp",
+    "name": "IBA National Talent Hunt Programme (NTHP)",
+    "provider": "Institute of Business Administration, Karachi",
+    "level": "undergraduate",
+    "country": "Pakistan",
+    "regions": [
+      "Pakistan"
+    ],
+    "funding_type": "full",
+    "amount_usd": 10000,
+    "deadline": "2027-06-15",
+    "fields": [
+      "business",
+      "computer_science",
+      "accounting_finance"
+    ],
+    "eligibility": "Students from small cities, villages or madaris. Strong aptitude in intermediate.",
+    "benefits": [
+      "Full tuition",
+      "Hostel",
+      "Books, stipend",
+      "Pre-admission prep"
+    ],
+    "application_url": "https://nthp.iba.edu.pk/",
+    "tags": [
+      "local",
+      "need-based",
+      "fully-funded"
+    ]
+  },
+  {
+    "slug": "nust-pm-scholarship",
+    "name": "NUST Prime Minister's Scholarship",
+    "provider": "National University of Sciences & Technology",
+    "level": "undergraduate",
+    "country": "Pakistan",
+    "regions": [
+      "Pakistan"
+    ],
+    "funding_type": "full",
+    "amount_usd": 5000,
+    "deadline": "2027-07-10",
+    "fields": [
+      "engineering",
+      "computer_science",
+      "ai",
+      "business"
+    ],
+    "eligibility": "Top scorers in NUST Entry Test (NET) from underprivileged background.",
+    "benefits": [
+      "Full tuition fee waiver",
+      "Boarding and meals",
+      "Books allowance"
+    ],
+    "application_url": "https://nust.edu.pk/admissions/scholarships/",
+    "tags": [
+      "local",
+      "merit",
+      "fully-funded"
+    ]
+  },
+  {
+    "slug": "giki-need-based",
+    "name": "GIKI Merit & Need-Based Scholarship",
+    "provider": "Ghulam Ishaq Khan Institute",
+    "level": "undergraduate",
+    "country": "Pakistan",
+    "regions": [
+      "Pakistan"
+    ],
+    "funding_type": "partial",
+    "amount_usd": 4000,
+    "deadline": "2027-08-15",
+    "fields": [
+      "engineering",
+      "computer_science",
+      "management"
+    ],
+    "eligibility": "GIKI students with CGPA above 3.0 and documented financial need.",
+    "benefits": [
+      "25-100% tuition waiver",
+      "Book allowance"
+    ],
+    "application_url": "https://giki.edu.pk/admissions/admissions-undergraduates/scholarships-fa/",
+    "tags": [
+      "local",
+      "merit",
+      "partial"
+    ]
+  },
+  {
+    "slug": "ehsaas-undergraduate",
+    "name": "Ehsaas Undergraduate Scholarship",
+    "provider": "Government of Pakistan",
+    "level": "undergraduate",
+    "country": "Pakistan",
+    "regions": [
+      "Pakistan"
+    ],
+    "funding_type": "full",
+    "amount_usd": 3500,
+    "deadline": "2027-09-30",
+    "fields": [
+      "any"
+    ],
+    "eligibility": "Pakistani students with household income under PKR 45,000/month enrolled in any HEC-recognized university.",
+    "benefits": [
+      "100% tuition reimbursement",
+      "Monthly stipend PKR 4,000",
+      "Books allowance"
+    ],
+    "application_url": "https://www.hec.gov.pk/english/scholarshipsgrants/Ehsaas/Pages/default.aspx",
+    "tags": [
+      "local",
+      "need-based",
+      "government"
+    ]
+  },
+  {
+    "slug": "peef-punjab",
+    "name": "PEEF Undergraduate Scholarship",
+    "provider": "Punjab Educational Endowment Fund",
+    "level": "undergraduate",
+    "country": "Pakistan",
+    "regions": [
+      "Punjab"
+    ],
+    "funding_type": "full",
+    "amount_usd": 3000,
+    "deadline": "2027-10-15",
+    "fields": [
+      "any"
+    ],
+    "eligibility": "Punjab-domiciled students in intermediate / undergraduate with household income under PKR 45,000/month.",
+    "benefits": [
+      "Full tuition",
+      "Hostel fees",
+      "Monthly allowance"
+    ],
+    "application_url": "https://peef.org.pk/",
+    "tags": [
+      "local",
+      "need-based",
+      "provincial"
+    ]
+  },
+  {
+    "slug": "seef-sindh",
+    "name": "SEEF Scholarship",
+    "provider": "Sindh Educational Endowment Fund",
+    "level": "undergraduate_masters",
+    "country": "Pakistan",
+    "regions": [
+      "Sindh"
+    ],
+    "funding_type": "full",
+    "amount_usd": 2500,
+    "deadline": "2027-09-30",
+    "fields": [
+      "any"
+    ],
+    "eligibility": "Sindh-domiciled students with household income under PKR 40,000/month.",
+    "benefits": [
+      "Full tuition reimbursement",
+      "Hostel + mess"
+    ],
+    "application_url": "https://seef.sindh.gov.pk/",
+    "tags": [
+      "local",
+      "need-based",
+      "provincial"
+    ]
+  },
+  {
+    "slug": "kpeef-kpk",
+    "name": "KPEEF Scholarship (KP)",
+    "provider": "Khyber Pakhtunkhwa Endowment Fund",
+    "level": "undergraduate_masters",
+    "country": "Pakistan",
+    "regions": [
+      "Khyber Pakhtunkhwa"
+    ],
+    "funding_type": "full",
+    "amount_usd": 2500,
+    "deadline": "2027-10-10",
+    "fields": [
+      "any"
+    ],
+    "eligibility": "KP-domiciled students with household income under PKR 45,000/month.",
+    "benefits": [
+      "Tuition fees paid directly to institution",
+      "Boarding"
+    ],
+    "application_url": "https://hed.gkp.pk/",
+    "tags": [
+      "local",
+      "need-based",
+      "provincial"
+    ]
+  },
+  {
+    "slug": "fbr-taxpayer",
+    "name": "FBR Taxpayers' Children Scholarship",
+    "provider": "Federal Board of Revenue",
+    "level": "undergraduate_masters",
+    "country": "Pakistan",
+    "regions": [
+      "Pakistan"
+    ],
+    "funding_type": "partial",
+    "amount_usd": 1500,
+    "deadline": "2026-12-31",
+    "fields": [
+      "any"
+    ],
+    "eligibility": "Children of filed-return taxpayers. CGPA 3.0+.",
+    "benefits": [
+      "Tuition reimbursement up to PKR 300,000/year"
+    ],
+    "application_url": "https://www.fbr.gov.pk/",
+    "tags": [
+      "local",
+      "merit",
+      "government"
+    ]
+  },
+  {
+    "slug": "benazir-undergraduate",
+    "name": "Benazir Undergraduate Scholarship",
+    "provider": "Benazir Income Support Programme",
+    "level": "undergraduate",
+    "country": "Pakistan",
+    "regions": [
+      "Pakistan"
+    ],
+    "funding_type": "full",
+    "amount_usd": 2000,
+    "deadline": "2027-11-10",
+    "fields": [
+      "any"
+    ],
+    "eligibility": "BISP beneficiary families' children enrolled in HEC-recognized universities.",
+    "benefits": [
+      "100% tuition",
+      "Monthly stipend",
+      "Books"
+    ],
+    "application_url": "https://www.hec.gov.pk/english/scholarshipsgrants/Ehsaas/Pages/default.aspx",
+    "tags": [
+      "local",
+      "need-based",
+      "government"
+    ]
+  },
+  {
+    "slug": "pm-youth-skill",
+    "name": "PM's Youth Skill Development Programme",
+    "provider": "Government of Pakistan",
+    "level": "certification",
+    "country": "Pakistan",
+    "regions": [
+      "Pakistan"
+    ],
+    "funding_type": "full",
+    "amount_usd": 500,
+    "deadline": "2027-06-30",
+    "fields": [
+      "technology",
+      "trades",
+      "freelancing"
+    ],
+    "eligibility": "Pakistani nationals 18-45 years. Free short courses in high-demand tech & trade skills.",
+    "benefits": [
+      "Free training (3-6 months)",
+      "Certificate",
+      "Job placement support"
+    ],
+    "application_url": "https://navttc.gov.pk/",
+    "tags": [
+      "local",
+      "skills",
+      "government"
+    ]
+  },
+  {
+    "slug": "adb-japan",
+    "name": "ADB-Japan Scholarship Program",
+    "provider": "Asian Development Bank",
+    "level": "masters",
+    "country": "Japan / Asia-Pacific",
+    "regions": [
+      "Japan",
+      "Singapore",
+      "Thailand",
+      "India",
+      "Hong Kong"
+    ],
+    "funding_type": "full",
+    "amount_usd": 42000,
+    "deadline": "2027-06-30",
+    "fields": [
+      "economics",
+      "management",
+      "science",
+      "technology",
+      "development"
+    ],
+    "eligibility": "Pakistani nationals under 35 with 2 years work experience in public/private sector.",
+    "benefits": [
+      "Full tuition",
+      "Stipend",
+      "Housing allowance",
+      "Books",
+      "Health insurance",
+      "Travel"
+    ],
+    "application_url": "https://www.adb.org/work-with-us/careers/japan-scholarship-program",
+    "tags": [
+      "international",
+      "regional",
+      "fully-funded"
+    ]
+  },
+  {
+    "slug": "schwarzman-china",
+    "name": "Schwarzman Scholars Program",
+    "provider": "Schwarzman Scholars / Tsinghua University",
+    "level": "masters",
+    "country": "China",
+    "regions": [
+      "China"
+    ],
+    "funding_type": "full",
+    "amount_usd": 65000,
+    "deadline": "2027-09-15",
+    "fields": [
+      "global_affairs",
+      "business",
+      "public_policy",
+      "international_relations"
+    ],
+    "eligibility": "Pakistani Bachelor's graduates under 29. Strong leadership profile.",
+    "benefits": [
+      "Full tuition at Tsinghua",
+      "Room & board",
+      "Travel",
+      "Insurance",
+      "Monthly stipend"
+    ],
+    "application_url": "https://www.schwarzmanscholars.org/",
+    "tags": [
+      "international",
+      "leadership",
+      "fully-funded"
+    ]
+  },
+  {
+    "slug": "quad-fellowship",
+    "name": "Quad Fellowship (US-based)",
+    "provider": "Quad Partners (US, Japan, Australia, India)",
+    "level": "masters_phd",
+    "country": "United States",
+    "regions": [
+      "US"
+    ],
+    "funding_type": "full",
+    "amount_usd": 100000,
+    "deadline": "2027-06-12",
+    "fields": [
+      "stem",
+      "technology",
+      "ai",
+      "quantum",
+      "biotech"
+    ],
+    "eligibility": "Pakistani nationals in STEM fields (expanded eligibility from 2025).",
+    "benefits": [
+      "Full tuition at US STEM graduate program",
+      "$50,000 one-time grant",
+      "Industry mentorship"
+    ],
+    "application_url": "https://www.quadfellowship.org/",
+    "tags": [
+      "international",
+      "stem",
+      "fully-funded",
+      "prestige"
+    ]
+  }
+]

@@ -1,0 +1,2 @@
+not enough labeled data: 0 records
+- at least 200 labeled records are needed

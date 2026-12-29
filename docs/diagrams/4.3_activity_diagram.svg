@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2500 2700" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#000000"/>
+    </marker>
+    <style>
+      .node     { fill: #8ED1E8; stroke: #3F8EAE; stroke-width: 1.2; }
+      .diamond  { fill: #8ED1E8; stroke: #3F8EAE; stroke-width: 1.2; }
+      .line     { stroke: #000000; stroke-width: 1; fill: none; }
+      .lbl      { font-size: 12px; fill: #000000; }
+      .dec      { font-size: 13px; fill: #000000; }
+    </style>
+  </defs>
+
+  <!-- TITLE -->
+  <text x="1250" y="40" text-anchor="middle" font-size="20" font-weight="bold">CareerIQ — Complete System Activity Diagram</text>
+
+  <!-- ===================== SECTION 1: AUTHENTICATION (Phase 2) ===================== -->
+  <circle cx="1250" cy="90" r="11" fill="#000000"/>
+  <line x1="1250" y1="101" x2="1250" y2="130" class="line" marker-end="url(#arr)"/>
+
+  <rect x="1170" y="132" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="1250" y="162" text-anchor="middle" font-size="14" font-weight="bold">Open CareerIQ App</text>
+
+  <line x1="1250" y1="182" x2="1250" y2="215" class="line" marker-end="url(#arr)"/>
+
+  <!-- Decision: Has account? -->
+  <polygon points="1250,215 1295,255 1250,295 1205,255" class="diamond"/>
+  <text x="1070" y="259" class="dec">Has account?</text>
+
+  <!-- False → Signup (right) -->
+  <line x1="1295" y1="255" x2="1430" y2="255" class="line" marker-end="url(#arr)"/>
+  <text x="1340" y="247" class="lbl">False</text>
+
+  <!-- True → Login (down) -->
+  <line x1="1250" y1="295" x2="1250" y2="325" class="line" marker-end="url(#arr)"/>
+  <text x="1258" y="320" class="lbl">True</text>
+
+  <!-- Login Branch -->
+  <rect x="1170" y="327" width="160" height="45" rx="12" ry="12" class="node"/>
+  <text x="1250" y="355" text-anchor="middle" font-weight="bold">Enter Credentials</text>
+
+  <line x1="1250" y1="372" x2="1250" y2="400" class="line" marker-end="url(#arr)"/>
+
+  <!-- Signup Branch -->
+  <rect x="1430" y="232" width="170" height="45" rx="12" ry="12" class="node"/>
+  <text x="1515" y="254" text-anchor="middle" font-weight="bold">Fill Signup Form</text>
+  <text x="1515" y="268" text-anchor="middle" font-size="10">name · email · password</text>
+
+  <line x1="1515" y1="277" x2="1515" y2="310" class="line" marker-end="url(#arr)"/>
+  <rect x="1430" y="312" width="170" height="45" rx="12" ry="12" class="node"/>
+  <text x="1515" y="334" text-anchor="middle" font-weight="bold">Validate (pydantic)</text>
+  <text x="1515" y="348" text-anchor="middle" font-size="10">email · password strength</text>
+
+  <line x1="1515" y1="357" x2="1515" y2="390" class="line" marker-end="url(#arr)"/>
+  <rect x="1430" y="392" width="170" height="45" rx="12" ry="12" class="node"/>
+  <text x="1515" y="414" text-anchor="middle" font-weight="bold">Hash Password</text>
+  <text x="1515" y="428" text-anchor="middle" font-size="10">Argon2id</text>
+
+  <line x1="1515" y1="437" x2="1515" y2="470" class="line" marker-end="url(#arr)"/>
+  <rect x="1430" y="472" width="170" height="45" rx="12" ry="12" class="node"/>
+  <text x="1515" y="494" text-anchor="middle" font-weight="bold">Create User Account</text>
+  <text x="1515" y="508" text-anchor="middle" font-size="10">users collection</text>
+
+  <!-- Decision: Credentials Valid? -->
+  <polygon points="1250,400 1295,440 1250,480 1205,440" class="diamond"/>
+  <text x="970" y="444" class="dec">Credentials valid?</text>
+
+  <!-- False → loop back -->
+  <polyline points="1205,440 1130,440 1130,350 1170,350" class="line" marker-end="url(#arr)"/>
+  <text x="1060" y="434" class="lbl">False</text>
+
+  <!-- True → Issue tokens -->
+  <line x1="1250" y1="480" x2="1250" y2="510" class="line" marker-end="url(#arr)"/>
+  <text x="1258" y="505" class="lbl">True</text>
+
+  <!-- Issue JWT -->
+  <rect x="1170" y="512" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="1250" y="537" text-anchor="middle" font-weight="bold">Issue JWT Access +</text>
+  <text x="1250" y="553" text-anchor="middle" font-weight="bold">Refresh Tokens</text>
+
+  <!-- Converge from signup to tokens -->
+  <polyline points="1515,517 1515,590 1330,590" class="line" marker-end="url(#arr)"/>
+
+  <!-- Arrow from tokens down to dashboard -->
+  <line x1="1250" y1="562" x2="1250" y2="620" class="line" marker-end="url(#arr)"/>
+
+  <!-- ===================== SECTION 2: DASHBOARD LOAD (Phase 3) ===================== -->
+  <rect x="750" y="622" width="1000" height="7" fill="#000000"/>
+
+  <line x1="950" y1="629" x2="950" y2="660" class="line" marker-end="url(#arr)"/>
+  <line x1="1250" y1="629" x2="1250" y2="660" class="line" marker-end="url(#arr)"/>
+  <line x1="1550" y1="629" x2="1550" y2="660" class="line" marker-end="url(#arr)"/>
+
+  <rect x="860" y="662" width="180" height="50" rx="12" ry="12" class="node"/>
+  <text x="950" y="687" text-anchor="middle" font-weight="bold">Load User Profile</text>
+  <text x="950" y="703" text-anchor="middle" font-size="10">GET /api/profile/me</text>
+
+  <rect x="1160" y="662" width="180" height="50" rx="12" ry="12" class="node"/>
+  <text x="1250" y="687" text-anchor="middle" font-weight="bold">Load Assessment</text>
+  <text x="1250" y="703" text-anchor="middle" font-weight="bold">Progress</text>
+
+  <rect x="1460" y="662" width="180" height="50" rx="12" ry="12" class="node"/>
+  <text x="1550" y="687" text-anchor="middle" font-weight="bold">Load Cached</text>
+  <text x="1550" y="703" text-anchor="middle" font-weight="bold">Recommendations</text>
+
+  <line x1="950" y1="712" x2="950" y2="740" class="line"/>
+  <line x1="1250" y1="712" x2="1250" y2="740" class="line"/>
+  <line x1="1550" y1="712" x2="1550" y2="740" class="line"/>
+  <rect x="750" y="740" width="1000" height="7" fill="#000000"/>
+
+  <line x1="1250" y1="747" x2="1250" y2="778" class="line" marker-end="url(#arr)"/>
+
+  <rect x="1140" y="780" width="220" height="60" rx="12" ry="12" class="node"/>
+  <text x="1250" y="807" text-anchor="middle" font-weight="bold">Display Personal</text>
+  <text x="1250" y="823" text-anchor="middle" font-weight="bold">Dashboard + Next Action</text>
+
+  <line x1="1250" y1="840" x2="1250" y2="875" class="line" marker-end="url(#arr)"/>
+
+  <!-- ===================== SECTION 3: ACTION DECISION ===================== -->
+  <polygon points="1250,875 1310,925 1250,975 1190,925" class="diamond"/>
+  <text x="990" y="930" class="dec">What action does user select?</text>
+
+  <!-- Horizontal distribution bar -->
+  <line x1="1250" y1="975" x2="1250" y2="1010" class="line"/>
+  <line x1="180" y1="1010" x2="2360" y2="1010" class="line"/>
+
+  <line x1="180"  y1="1010" x2="180"  y2="1045" class="line" marker-end="url(#arr)"/>
+  <line x1="540"  y1="1010" x2="540"  y2="1045" class="line" marker-end="url(#arr)"/>
+  <line x1="900"  y1="1010" x2="900"  y2="1045" class="line" marker-end="url(#arr)"/>
+  <line x1="1260" y1="1010" x2="1260" y2="1045" class="line" marker-end="url(#arr)"/>
+  <line x1="1620" y1="1010" x2="1620" y2="1045" class="line" marker-end="url(#arr)"/>
+  <line x1="2080" y1="1010" x2="2080" y2="1045" class="line" marker-end="url(#arr)"/>
+  <line x1="2360" y1="1010" x2="2360" y2="1045" class="line" marker-end="url(#arr)"/>
+
+  <text x="105"  y="1005" class="lbl">[Assessment]</text>
+  <text x="460"  y="1005" class="lbl">[Recommendations]</text>
+  <text x="835"  y="1005" class="lbl">[Gaps/Roadmap]</text>
+  <text x="1215" y="1005" class="lbl">[Interview]</text>
+  <text x="1595" y="1005" class="lbl">[Reports]</text>
+  <text x="2045" y="1005" class="lbl">[Numerology]</text>
+  <text x="2330" y="1005" class="lbl">[Admin]</text>
+
+  <!-- ===================== BRANCH 1: ASSESSMENT (Phase 4) [center x=180] ===================== -->
+  <rect x="100" y="1047" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="180" y="1072" text-anchor="middle" font-weight="bold">Choose Assessment</text>
+  <text x="180" y="1088" text-anchor="middle" font-size="10">Personality / Skills / Interests</text>
+
+  <line x1="180" y1="1097" x2="180" y2="1130" class="line" marker-end="url(#arr)"/>
+  <rect x="100" y="1132" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="180" y="1157" text-anchor="middle" font-weight="bold">Load Questions</text>
+  <text x="180" y="1173" text-anchor="middle" font-size="10">40 / 55 / 30 items</text>
+
+  <line x1="180" y1="1182" x2="180" y2="1215" class="line" marker-end="url(#arr)"/>
+  <rect x="100" y="1217" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="180" y="1242" text-anchor="middle" font-weight="bold">Answer &amp; Autosave</text>
+  <text x="180" y="1258" text-anchor="middle" font-size="10">2s debounce</text>
+
+  <line x1="180" y1="1267" x2="180" y2="1300" class="line" marker-end="url(#arr)"/>
+  <polygon points="180,1300 225,1340 180,1380 135,1340" class="diamond"/>
+  <text x="10" y="1345" class="dec">All answered?</text>
+
+  <polyline points="135,1340 70,1340 70,1242 100,1242" class="line" marker-end="url(#arr)"/>
+  <text x="30" y="1332" class="lbl">False</text>
+
+  <line x1="180" y1="1380" x2="180" y2="1410" class="line" marker-end="url(#arr)"/>
+  <text x="188" y="1405" class="lbl">True</text>
+
+  <rect x="100" y="1412" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="180" y="1437" text-anchor="middle" font-weight="bold">Submit &amp; Score</text>
+  <text x="180" y="1453" text-anchor="middle" font-size="10">MBTI / stars / RIASEC</text>
+
+  <line x1="180" y1="1462" x2="180" y2="1495" class="line" marker-end="url(#arr)"/>
+  <rect x="100" y="1497" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="180" y="1522" text-anchor="middle" font-weight="bold">Save Result &amp;</text>
+  <text x="180" y="1538" text-anchor="middle" font-weight="bold">Regenerate Recs</text>
+
+  <line x1="180" y1="1547" x2="180" y2="2350" class="line" marker-end="url(#arr)"/>
+
+  <!-- ===================== BRANCH 2: RECOMMENDATIONS (Phase 5) [center x=540] ===================== -->
+  <rect x="460" y="1047" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="540" y="1072" text-anchor="middle" font-weight="bold">Open Career</text>
+  <text x="540" y="1088" text-anchor="middle" font-weight="bold">Matches Page</text>
+
+  <line x1="540" y1="1097" x2="540" y2="1130" class="line" marker-end="url(#arr)"/>
+  <polygon points="540,1130 585,1170 540,1210 495,1170" class="diamond"/>
+  <text x="340" y="1174" class="dec">Assessments done?</text>
+
+  <!-- False → right to small Prompt box in gap (between branch 2 and 3) -->
+  <line x1="585" y1="1170" x2="665" y2="1170" class="line" marker-end="url(#arr)"/>
+  <text x="595" y="1162" class="lbl">False</text>
+
+  <rect x="665" y="1145" width="150" height="50" rx="12" ry="12" class="node"/>
+  <text x="740" y="1168" text-anchor="middle" font-weight="bold" font-size="11">Prompt to Take</text>
+  <text x="740" y="1183" text-anchor="middle" font-weight="bold" font-size="11">Assessment</text>
+
+  <line x1="540" y1="1210" x2="540" y2="1245" class="line" marker-end="url(#arr)"/>
+  <text x="548" y="1240" class="lbl">True</text>
+
+  <rect x="460" y="1247" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="540" y="1272" text-anchor="middle" font-weight="bold">Compute Weighted</text>
+  <text x="540" y="1288" text-anchor="middle" font-size="10">40/25/25/10 scores</text>
+
+  <line x1="540" y1="1297" x2="540" y2="1330" class="line" marker-end="url(#arr)"/>
+  <rect x="460" y="1332" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="540" y="1357" text-anchor="middle" font-weight="bold">Rank 59 Careers</text>
+  <text x="540" y="1373" text-anchor="middle" font-size="10">with explanations</text>
+
+  <line x1="540" y1="1382" x2="540" y2="1415" class="line" marker-end="url(#arr)"/>
+  <rect x="460" y="1417" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="540" y="1442" text-anchor="middle" font-weight="bold">Display Ranked</text>
+  <text x="540" y="1458" text-anchor="middle" font-weight="bold">List</text>
+
+  <line x1="540" y1="1467" x2="540" y2="1500" class="line" marker-end="url(#arr)"/>
+  <rect x="460" y="1502" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="540" y="1527" text-anchor="middle" font-weight="bold">View &quot;Why this</text>
+  <text x="540" y="1543" text-anchor="middle" font-weight="bold">Match?&quot; Detail</text>
+
+  <line x1="540" y1="1552" x2="540" y2="2350" class="line" marker-end="url(#arr)"/>
+  <line x1="740" y1="1195" x2="740" y2="2350" class="line" marker-end="url(#arr)"/>
+
+  <!-- ===================== BRANCH 3: GAPS/ROADMAP (Phase 6) [center x=900] ===================== -->
+  <rect x="820" y="1047" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="900" y="1072" text-anchor="middle" font-weight="bold">Select Target</text>
+  <text x="900" y="1088" text-anchor="middle" font-weight="bold">Career</text>
+
+  <line x1="900" y1="1097" x2="900" y2="1130" class="line" marker-end="url(#arr)"/>
+  <rect x="820" y="1132" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="900" y="1157" text-anchor="middle" font-weight="bold">Compute Skill Gaps</text>
+  <text x="900" y="1173" text-anchor="middle" font-size="10">user level vs required</text>
+
+  <line x1="900" y1="1182" x2="900" y2="1215" class="line" marker-end="url(#arr)"/>
+  <rect x="820" y="1217" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="900" y="1242" text-anchor="middle" font-weight="bold">Display Gap</text>
+  <text x="900" y="1258" text-anchor="middle" font-weight="bold">Breakdown</text>
+
+  <line x1="900" y1="1267" x2="900" y2="1300" class="line" marker-end="url(#arr)"/>
+  <polygon points="900,1300 945,1340 900,1380 855,1340" class="diamond"/>
+  <text x="700" y="1345" class="dec">Generate roadmap?</text>
+
+  <!-- False → right to End directly -->
+  <polyline points="945,1340 1030,1340 1030,2350" class="line" marker-end="url(#arr)"/>
+  <text x="955" y="1332" class="lbl">False</text>
+
+  <line x1="900" y1="1380" x2="900" y2="1410" class="line" marker-end="url(#arr)"/>
+  <text x="908" y="1405" class="lbl">True</text>
+
+  <rect x="820" y="1412" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="900" y="1437" text-anchor="middle" font-weight="bold">Build Learning</text>
+  <text x="900" y="1453" text-anchor="middle" font-weight="bold">Roadmap</text>
+
+  <line x1="900" y1="1462" x2="900" y2="1495" class="line" marker-end="url(#arr)"/>
+  <rect x="820" y="1497" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="900" y="1522" text-anchor="middle" font-weight="bold">Track Steps</text>
+  <text x="900" y="1538" text-anchor="middle" font-size="10">toggle completion</text>
+
+  <line x1="900" y1="1547" x2="900" y2="2350" class="line" marker-end="url(#arr)"/>
+
+  <!-- ===================== BRANCH 4: INTERVIEW (Phase 7) [center x=1260] ===================== -->
+  <rect x="1180" y="1047" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="1260" y="1072" text-anchor="middle" font-weight="bold">Select Category &amp;</text>
+  <text x="1260" y="1088" text-anchor="middle" font-weight="bold">Question Count</text>
+
+  <line x1="1260" y1="1097" x2="1260" y2="1130" class="line" marker-end="url(#arr)"/>
+  <rect x="1180" y="1132" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="1260" y="1157" text-anchor="middle" font-weight="bold">Start Interview</text>
+  <text x="1260" y="1173" text-anchor="middle" font-weight="bold">Session</text>
+
+  <line x1="1260" y1="1182" x2="1260" y2="1215" class="line" marker-end="url(#arr)"/>
+  <rect x="1180" y="1217" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="1260" y="1242" text-anchor="middle" font-weight="bold">Record Answer</text>
+  <text x="1260" y="1258" text-anchor="middle" font-size="10">voice (Web Speech) / text</text>
+
+  <line x1="1260" y1="1267" x2="1260" y2="1300" class="line" marker-end="url(#arr)"/>
+  <polygon points="1260,1300 1305,1340 1260,1380 1215,1340" class="diamond"/>
+  <text x="1080" y="1345" class="dec">More questions?</text>
+
+  <polyline points="1215,1340 1150,1340 1150,1242 1180,1242" class="line" marker-end="url(#arr)"/>
+  <text x="1105" y="1332" class="lbl">True</text>
+
+  <line x1="1260" y1="1380" x2="1260" y2="1410" class="line" marker-end="url(#arr)"/>
+  <text x="1268" y="1405" class="lbl">False</text>
+
+  <rect x="1180" y="1412" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="1260" y="1437" text-anchor="middle" font-weight="bold">Score Session</text>
+  <text x="1260" y="1453" text-anchor="middle" font-size="10">delivery + content</text>
+
+  <line x1="1260" y1="1462" x2="1260" y2="1495" class="line" marker-end="url(#arr)"/>
+  <rect x="1180" y="1497" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="1260" y="1522" text-anchor="middle" font-weight="bold">Save &amp; Display</text>
+  <text x="1260" y="1538" text-anchor="middle" font-weight="bold">Results</text>
+
+  <line x1="1260" y1="1547" x2="1260" y2="2350" class="line" marker-end="url(#arr)"/>
+
+  <!-- ===================== BRANCH 5: REPORTS (Phase 8) [center x=1620] ===================== -->
+  <rect x="1540" y="1047" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="1620" y="1072" text-anchor="middle" font-weight="bold">Request Report</text>
+  <text x="1620" y="1088" text-anchor="middle" font-size="10">POST /api/reports</text>
+
+  <line x1="1620" y1="1097" x2="1620" y2="1130" class="line" marker-end="url(#arr)"/>
+  <rect x="1540" y="1132" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="1620" y="1157" text-anchor="middle" font-weight="bold">Collect User Data</text>
+  <text x="1620" y="1173" text-anchor="middle" font-size="10">profile · assessments · recs</text>
+
+  <line x1="1620" y1="1182" x2="1620" y2="1215" class="line" marker-end="url(#arr)"/>
+  <rect x="1540" y="1217" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="1620" y="1242" text-anchor="middle" font-weight="bold">Build PDF</text>
+  <text x="1620" y="1258" text-anchor="middle" font-size="10">reportlab · 8 sections</text>
+
+  <line x1="1620" y1="1267" x2="1620" y2="1300" class="line" marker-end="url(#arr)"/>
+  <rect x="1540" y="1302" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="1620" y="1327" text-anchor="middle" font-weight="bold">Save PDF Bytes</text>
+  <text x="1620" y="1343" text-anchor="middle" font-size="10">reports collection</text>
+
+  <line x1="1620" y1="1352" x2="1620" y2="1385" class="line" marker-end="url(#arr)"/>
+  <rect x="1540" y="1387" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="1620" y="1412" text-anchor="middle" font-weight="bold">Download / View</text>
+  <text x="1620" y="1428" text-anchor="middle" font-weight="bold">PDF</text>
+
+  <line x1="1620" y1="1437" x2="1620" y2="2350" class="line" marker-end="url(#arr)"/>
+
+  <!-- ===================== BRANCH 6: NUMEROLOGY (Phase 9) [center x=2080] ===================== -->
+  <rect x="2000" y="1047" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="2080" y="1072" text-anchor="middle" font-weight="bold">Open Numerology</text>
+  <text x="2080" y="1088" text-anchor="middle" font-size="10">(TRADITIONAL · isolated)</text>
+
+  <line x1="2080" y1="1097" x2="2080" y2="1130" class="line" marker-end="url(#arr)"/>
+  <polygon points="2080,1130 2125,1170 2080,1210 2035,1170" class="diamond"/>
+  <text x="1900" y="1174" class="dec">Profile saved?</text>
+
+  <!-- False → left to sub-boxes -->
+  <line x1="2035" y1="1170" x2="1960" y2="1170" class="line" marker-end="url(#arr)"/>
+  <text x="1968" y="1162" class="lbl">False</text>
+
+  <rect x="1810" y="1145" width="150" height="50" rx="12" ry="12" class="node"/>
+  <text x="1885" y="1168" text-anchor="middle" font-weight="bold" font-size="11">Enter Name</text>
+  <text x="1885" y="1183" text-anchor="middle" font-weight="bold" font-size="11">+ Birth Date</text>
+
+  <line x1="1885" y1="1195" x2="1885" y2="1245" class="line" marker-end="url(#arr)"/>
+  <rect x="1810" y="1247" width="150" height="50" rx="12" ry="12" class="node"/>
+  <text x="1885" y="1270" text-anchor="middle" font-weight="bold" font-size="11">Calculate</text>
+  <text x="1885" y="1285" text-anchor="middle" font-weight="bold" font-size="11">Numbers</text>
+
+  <!-- From calculate chart to display chart -->
+  <polyline points="1885,1297 1885,1335 2000,1335" class="line" marker-end="url(#arr)"/>
+
+  <line x1="2080" y1="1210" x2="2080" y2="1245" class="line" marker-end="url(#arr)"/>
+  <text x="2088" y="1240" class="lbl">True</text>
+
+  <rect x="2000" y="1247" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="2080" y="1272" text-anchor="middle" font-weight="bold">Load Saved Profile</text>
+  <text x="2080" y="1288" text-anchor="middle" font-size="10">Five numbers</text>
+
+  <line x1="2080" y1="1297" x2="2080" y2="1330" class="line" marker-end="url(#arr)"/>
+  <rect x="2000" y="1332" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="2080" y="1357" text-anchor="middle" font-weight="bold">Display Numbers +</text>
+  <text x="2080" y="1373" text-anchor="middle" font-weight="bold">Personal Year</text>
+
+  <line x1="2080" y1="1382" x2="2080" y2="1415" class="line" marker-end="url(#arr)"/>
+  <rect x="2000" y="1417" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="2080" y="1442" text-anchor="middle" font-weight="bold">View Career</text>
+  <text x="2080" y="1458" text-anchor="middle" font-weight="bold">Insights (lore)</text>
+
+  <line x1="2080" y1="1467" x2="2080" y2="2350" class="line" marker-end="url(#arr)"/>
+
+  <!-- ===================== BRANCH 7: ADMIN (Phase 10) [center x=2360] ===================== -->
+  <polygon points="2360,1045 2405,1085 2360,1125 2315,1085" class="diamond"/>
+  <text x="2220" y="1089" class="dec">Is admin?</text>
+
+  <!-- False → down to End directly -->
+  <polyline points="2405,1085 2460,1085 2460,2350" class="line" marker-end="url(#arr)"/>
+  <text x="2415" y="1078" class="lbl">False</text>
+
+  <line x1="2360" y1="1125" x2="2360" y2="1155" class="line" marker-end="url(#arr)"/>
+  <text x="2368" y="1150" class="lbl">True</text>
+
+  <rect x="2280" y="1157" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="2360" y="1182" text-anchor="middle" font-weight="bold">Load Platform</text>
+  <text x="2360" y="1198" text-anchor="middle" font-weight="bold">Stats</text>
+
+  <line x1="2360" y1="1207" x2="2360" y2="1240" class="line" marker-end="url(#arr)"/>
+  <rect x="2280" y="1242" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="2360" y="1267" text-anchor="middle" font-weight="bold">Manage Users</text>
+  <text x="2360" y="1283" text-anchor="middle" font-size="10">list · search · filter</text>
+
+  <line x1="2360" y1="1292" x2="2360" y2="1325" class="line" marker-end="url(#arr)"/>
+  <rect x="2280" y="1327" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="2360" y="1352" text-anchor="middle" font-weight="bold">Toggle Active /</text>
+  <text x="2360" y="1368" text-anchor="middle" font-weight="bold">Change Role / Delete</text>
+
+  <line x1="2360" y1="1377" x2="2360" y2="1410" class="line" marker-end="url(#arr)"/>
+  <rect x="2280" y="1412" width="160" height="50" rx="12" ry="12" class="node"/>
+  <text x="2360" y="1437" text-anchor="middle" font-weight="bold">Manage Career</text>
+  <text x="2360" y="1453" text-anchor="middle" font-weight="bold">Catalog (CRUD)</text>
+
+  <line x1="2360" y1="1462" x2="2360" y2="2350" class="line" marker-end="url(#arr)"/>
+
+  <!-- ===================== FINAL MERGE AND END ===================== -->
+  <rect x="150" y="2350" width="2320" height="7" fill="#000000"/>
+  <line x1="1250" y1="2357" x2="1250" y2="2405" class="line" marker-end="url(#arr)"/>
+
+  <rect x="1130" y="2407" width="240" height="50" rx="12" ry="12" class="node"/>
+  <text x="1250" y="2432" text-anchor="middle" font-weight="bold">Return to Dashboard</text>
+  <text x="1250" y="2448" text-anchor="middle" font-size="10">or Logout</text>
+
+  <line x1="1250" y1="2457" x2="1250" y2="2500" class="line" marker-end="url(#arr)"/>
+
+  <!-- End target node -->
+  <circle cx="1250" cy="2520" r="14" fill="#FFFFFF" stroke="#000000" stroke-width="1.5"/>
+  <circle cx="1250" cy="2520" r="7" fill="#000000"/>
+
+  <text x="1250" y="2600" text-anchor="middle" font-weight="bold" font-size="16">Figure 4.3 — Activity Diagram (Complete CareerIQ System)</text>
+  <text x="1250" y="2620" text-anchor="middle" font-size="11" font-style="italic">Covering all 10 phases of CareerIQ</text>
+
+  <!-- Phases coverage legend (top-left corner) -->
+  <rect x="40" y="100" width="300" height="200" rx="8" ry="8" fill="#FFFFFF" stroke="#3F8EAE" stroke-width="1.2"/>
+  <text x="190" y="124" text-anchor="middle" font-weight="bold" font-size="13">Phase Coverage</text>
+  <text x="55" y="150" font-size="11">Phase 1: Foundation + Catalog Seed</text>
+  <text x="55" y="166" font-size="11">Phase 2: Authentication (Login/Signup)</text>
+  <text x="55" y="182" font-size="11">Phase 3: Profile &amp; Personal Dashboard</text>
+  <text x="55" y="198" font-size="11">Phase 4: Three Assessments</text>
+  <text x="55" y="214" font-size="11">Phase 5: Career Recommendations</text>
+  <text x="55" y="230" font-size="11">Phase 6: Skill Gaps &amp; Roadmaps</text>
+  <text x="55" y="246" font-size="11">Phase 7: Voice Mock Interview</text>
+  <text x="55" y="262" font-size="11">Phase 8: PDF Report Generation</text>
+  <text x="55" y="278" font-size="11">Phase 9: Numerology (isolated)</text>
+  <text x="55" y="294" font-size="11">Phase 10: Admin + Hardening</text>
+</svg>

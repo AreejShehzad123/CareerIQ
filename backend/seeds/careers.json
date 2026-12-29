@@ -1,0 +1,1592 @@
+[
+  {
+    "slug": "software-engineer",
+    "title": "Software Engineer",
+    "field": "Information Technology",
+    "description": "Designs, builds and maintains software systems and applications.",
+    "riasec": "IRC",
+    "mbti_fit": [
+      "INTJ",
+      "INTP",
+      "ISTJ",
+      "ENTJ"
+    ],
+    "sectors": [
+      "Software houses",
+      "Startups",
+      "Banks and fintech"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "programming": 5,
+      "python": 4,
+      "databases": 4,
+      "system_design": 4,
+      "software_testing": 3,
+      "problem_solving": 5,
+      "teamwork": 4,
+      "critical_thinking": 4
+    }
+  },
+  {
+    "slug": "mobile-app-developer",
+    "title": "Mobile App Developer",
+    "field": "Information Technology",
+    "description": "Builds Android and iOS applications for consumers and businesses.",
+    "riasec": "IRA",
+    "mbti_fit": [
+      "INTP",
+      "ISTP",
+      "INTJ",
+      "ENFP"
+    ],
+    "sectors": [
+      "Software houses",
+      "Startups",
+      "Banks and fintech"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "programming": 5,
+      "mobile_dev": 5,
+      "ui_design": 3,
+      "databases": 3,
+      "problem_solving": 4,
+      "creativity": 3,
+      "teamwork": 3
+    }
+  },
+  {
+    "slug": "web-developer",
+    "title": "Web Developer",
+    "field": "Information Technology",
+    "description": "Creates and maintains websites and web applications.",
+    "riasec": "IRA",
+    "mbti_fit": [
+      "INTP",
+      "ISTP",
+      "ENFP",
+      "INFP"
+    ],
+    "sectors": [
+      "Software houses",
+      "Startups",
+      "Banks and fintech"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "programming": 4,
+      "web_dev": 5,
+      "ui_design": 3,
+      "databases": 3,
+      "problem_solving": 4,
+      "creativity": 3,
+      "attention_to_detail": 3
+    }
+  },
+  {
+    "slug": "game-developer",
+    "title": "Game Developer",
+    "field": "Information Technology",
+    "description": "Builds interactive games and real-time simulations.",
+    "riasec": "IRA",
+    "mbti_fit": [
+      "INTP",
+      "ENFP",
+      "ISTP",
+      "INTJ"
+    ],
+    "sectors": [
+      "Game studios",
+      "Startups",
+      "Freelance"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "programming": 5,
+      "creativity": 4,
+      "problem_solving": 4,
+      "teamwork": 4,
+      "graphic_design": 2,
+      "system_design": 3
+    }
+  },
+  {
+    "slug": "data-analyst",
+    "title": "Data Analyst",
+    "field": "Information Technology",
+    "description": "Turns data into insights and reports that guide business decisions.",
+    "riasec": "ICI",
+    "mbti_fit": [
+      "ISTJ",
+      "INTJ",
+      "INTP",
+      "ESTJ"
+    ],
+    "sectors": [
+      "Banks and fintech",
+      "Telecom",
+      "E-commerce",
+      "Consulting"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "data_analysis": 5,
+      "databases": 4,
+      "statistics": 4,
+      "excel": 4,
+      "communication": 4,
+      "critical_thinking": 4,
+      "attention_to_detail": 4
+    }
+  },
+  {
+    "slug": "data-scientist",
+    "title": "Data Scientist",
+    "field": "Information Technology",
+    "description": "Builds statistical and machine learning models to solve complex problems.",
+    "riasec": "IRA",
+    "mbti_fit": [
+      "INTJ",
+      "INTP",
+      "ENTJ",
+      "INFJ"
+    ],
+    "sectors": [
+      "Software houses",
+      "Telecom",
+      "Banks and fintech",
+      "Research"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "python": 5,
+      "statistics": 5,
+      "machine_learning": 4,
+      "data_analysis": 5,
+      "databases": 3,
+      "critical_thinking": 5,
+      "communication": 3
+    }
+  },
+  {
+    "slug": "ml-engineer",
+    "title": "Machine Learning Engineer",
+    "field": "Information Technology",
+    "description": "Develops and deploys machine learning systems at scale.",
+    "riasec": "IRC",
+    "mbti_fit": [
+      "INTJ",
+      "INTP",
+      "ISTJ",
+      "ENTJ"
+    ],
+    "sectors": [
+      "Software houses",
+      "Startups",
+      "Research"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "python": 5,
+      "machine_learning": 5,
+      "programming": 5,
+      "statistics": 4,
+      "cloud": 3,
+      "system_design": 4,
+      "problem_solving": 5
+    }
+  },
+  {
+    "slug": "data-engineer",
+    "title": "Data Engineer",
+    "field": "Information Technology",
+    "description": "Builds the pipelines and warehouses that make data usable.",
+    "riasec": "IRC",
+    "mbti_fit": [
+      "ISTJ",
+      "INTJ",
+      "INTP",
+      "ISTP"
+    ],
+    "sectors": [
+      "Software houses",
+      "Banks and fintech",
+      "Telecom"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "programming": 4,
+      "python": 4,
+      "databases": 5,
+      "cloud": 4,
+      "devops": 3,
+      "system_design": 4,
+      "problem_solving": 4
+    }
+  },
+  {
+    "slug": "cybersecurity-analyst",
+    "title": "Cybersecurity Analyst",
+    "field": "Information Technology",
+    "description": "Protects systems and data from threats and responds to incidents.",
+    "riasec": "IRC",
+    "mbti_fit": [
+      "ISTJ",
+      "INTJ",
+      "ISTP",
+      "INTP"
+    ],
+    "sectors": [
+      "Banks and fintech",
+      "Telecom",
+      "Government",
+      "Consulting"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "cybersecurity": 5,
+      "networking": 4,
+      "problem_solving": 4,
+      "attention_to_detail": 5,
+      "critical_thinking": 4,
+      "communication": 3
+    }
+  },
+  {
+    "slug": "cloud-engineer",
+    "title": "Cloud Engineer",
+    "field": "Information Technology",
+    "description": "Designs and operates cloud infrastructure and services.",
+    "riasec": "IRC",
+    "mbti_fit": [
+      "ISTJ",
+      "INTJ",
+      "ISTP",
+      "INTP"
+    ],
+    "sectors": [
+      "Software houses",
+      "Telecom",
+      "Consulting"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "cloud": 5,
+      "networking": 4,
+      "devops": 4,
+      "cybersecurity": 3,
+      "programming": 3,
+      "problem_solving": 4
+    }
+  },
+  {
+    "slug": "devops-engineer",
+    "title": "DevOps Engineer",
+    "field": "Information Technology",
+    "description": "Automates building, testing and deploying software reliably.",
+    "riasec": "IRC",
+    "mbti_fit": [
+      "ISTJ",
+      "ISTP",
+      "INTJ",
+      "ENTJ"
+    ],
+    "sectors": [
+      "Software houses",
+      "Startups",
+      "Banks and fintech"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "devops": 5,
+      "cloud": 4,
+      "programming": 4,
+      "networking": 3,
+      "problem_solving": 4,
+      "teamwork": 4
+    }
+  },
+  {
+    "slug": "qa-engineer",
+    "title": "QA and Test Engineer",
+    "field": "Information Technology",
+    "description": "Ensures software quality through planning and executing tests.",
+    "riasec": "CIR",
+    "mbti_fit": [
+      "ISTJ",
+      "ISFJ",
+      "INTJ",
+      "ESTJ"
+    ],
+    "sectors": [
+      "Software houses",
+      "Startups",
+      "Banks and fintech"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "software_testing": 5,
+      "programming": 3,
+      "attention_to_detail": 5,
+      "communication": 3,
+      "problem_solving": 4,
+      "time_management": 3
+    }
+  },
+  {
+    "slug": "ux-ui-designer",
+    "title": "UX/UI Designer",
+    "field": "Information Technology",
+    "description": "Designs usable, attractive digital products centered on users.",
+    "riasec": "AIS",
+    "mbti_fit": [
+      "INFP",
+      "ENFP",
+      "INFJ",
+      "ISFP"
+    ],
+    "sectors": [
+      "Software houses",
+      "Startups",
+      "Banks and fintech",
+      "Agencies"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "ui_design": 5,
+      "graphic_design": 4,
+      "creativity": 5,
+      "empathy": 4,
+      "communication": 4,
+      "research_methods": 3
+    }
+  },
+  {
+    "slug": "database-administrator",
+    "title": "Database Administrator",
+    "field": "Information Technology",
+    "description": "Manages, secures and tunes databases for organizations.",
+    "riasec": "CIR",
+    "mbti_fit": [
+      "ISTJ",
+      "INTJ",
+      "ISFJ",
+      "ESTJ"
+    ],
+    "sectors": [
+      "Banks and fintech",
+      "Telecom",
+      "Government"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "databases": 5,
+      "cybersecurity": 3,
+      "system_design": 3,
+      "attention_to_detail": 5,
+      "problem_solving": 4
+    }
+  },
+  {
+    "slug": "network-engineer",
+    "title": "Network Engineer",
+    "field": "Information Technology",
+    "description": "Plans and maintains the networks organizations rely on.",
+    "riasec": "RIC",
+    "mbti_fit": [
+      "ISTJ",
+      "ISTP",
+      "INTJ",
+      "ESTJ"
+    ],
+    "sectors": [
+      "Telecom",
+      "Banks and fintech",
+      "ISPs"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "networking": 5,
+      "cybersecurity": 3,
+      "problem_solving": 4,
+      "attention_to_detail": 4,
+      "time_management": 3
+    }
+  },
+  {
+    "slug": "it-project-manager",
+    "title": "IT Project Manager",
+    "field": "Information Technology",
+    "description": "Leads software and IT projects from planning to delivery.",
+    "riasec": "ECS",
+    "mbti_fit": [
+      "ENTJ",
+      "ESTJ",
+      "INTJ",
+      "ENFJ"
+    ],
+    "sectors": [
+      "Software houses",
+      "Startups",
+      "Banks and fintech",
+      "Consulting"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "project_management": 5,
+      "communication": 5,
+      "leadership": 4,
+      "time_management": 4,
+      "business_analysis": 3,
+      "negotiation": 3,
+      "teamwork": 4
+    }
+  },
+  {
+    "slug": "business-analyst",
+    "title": "Business Analyst",
+    "field": "Information Technology",
+    "description": "Bridges business needs and technical solutions through requirements and analysis.",
+    "riasec": "ECI",
+    "mbti_fit": [
+      "ENTJ",
+      "ESTJ",
+      "INTJ",
+      "ENFJ"
+    ],
+    "sectors": [
+      "Software houses",
+      "Startups",
+      "Banks and fintech",
+      "Consulting"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "business_analysis": 5,
+      "communication": 5,
+      "data_analysis": 3,
+      "critical_thinking": 4,
+      "excel": 3,
+      "project_management": 3,
+      "teamwork": 4
+    }
+  },
+  {
+    "slug": "technical-writer",
+    "title": "Technical Writer",
+    "field": "Information Technology",
+    "description": "Writes clear documentation for software, products and processes.",
+    "riasec": "ACI",
+    "mbti_fit": [
+      "INFJ",
+      "INTP",
+      "ISFJ",
+      "INFP"
+    ],
+    "sectors": [
+      "Software houses",
+      "Startups",
+      "Banks and fintech"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "content_writing": 5,
+      "communication": 5,
+      "attention_to_detail": 4,
+      "programming": 2,
+      "research_methods": 3,
+      "time_management": 3
+    }
+  },
+  {
+    "slug": "erp-consultant",
+    "title": "ERP Consultant",
+    "field": "Information Technology",
+    "description": "Implements and customizes enterprise software for business operations.",
+    "riasec": "ECI",
+    "mbti_fit": [
+      "ESTJ",
+      "ENTJ",
+      "ISTJ",
+      "ENFJ"
+    ],
+    "sectors": [
+      "Consulting",
+      "Manufacturing",
+      "Banks and fintech"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "business_analysis": 4,
+      "databases": 3,
+      "communication": 5,
+      "project_management": 3,
+      "problem_solving": 4,
+      "adaptability": 4
+    }
+  },
+  {
+    "slug": "product-manager",
+    "title": "Product Manager",
+    "field": "Business and Finance",
+    "description": "Defines what to build and why, aligning users, business and engineering.",
+    "riasec": "ECA",
+    "mbti_fit": [
+      "ENTJ",
+      "ENFJ",
+      "INTJ",
+      "ENTP"
+    ],
+    "sectors": [
+      "Software houses",
+      "Startups",
+      "Banks and fintech",
+      "E-commerce"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "business_analysis": 4,
+      "communication": 5,
+      "leadership": 4,
+      "critical_thinking": 4,
+      "data_analysis": 3,
+      "ui_design": 2,
+      "negotiation": 3,
+      "creativity": 3
+    }
+  },
+  {
+    "slug": "digital-marketer",
+    "title": "Digital Marketing Specialist",
+    "field": "Business and Finance",
+    "description": "Plans and runs online campaigns to grow audiences and sales.",
+    "riasec": "ECA",
+    "mbti_fit": [
+      "ENFP",
+      "ENTP",
+      "ESFP",
+      "ENFJ"
+    ],
+    "sectors": [
+      "Agencies",
+      "E-commerce",
+      "Startups"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "digital_marketing": 5,
+      "seo": 4,
+      "content_writing": 3,
+      "data_analysis": 3,
+      "creativity": 4,
+      "communication": 4
+    }
+  },
+  {
+    "slug": "social-media-manager",
+    "title": "Social Media Manager",
+    "field": "Creative and Media",
+    "description": "Builds a brand's voice and community on social platforms.",
+    "riasec": "AES",
+    "mbti_fit": [
+      "ENFP",
+      "ESFP",
+      "ENFJ",
+      "ENTP"
+    ],
+    "sectors": [
+      "Agencies",
+      "E-commerce",
+      "Media"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "digital_marketing": 4,
+      "content_writing": 4,
+      "graphic_design": 3,
+      "creativity": 5,
+      "communication": 4,
+      "time_management": 3
+    }
+  },
+  {
+    "slug": "accountant",
+    "title": "Accountant",
+    "field": "Business and Finance",
+    "description": "Records, audits and reports an organization's financial activity.",
+    "riasec": "CEI",
+    "mbti_fit": [
+      "ISTJ",
+      "ESTJ",
+      "ISFJ",
+      "INTJ"
+    ],
+    "sectors": [
+      "Banks and fintech",
+      "Audit firms",
+      "Corporate"
+    ],
+    "growth_outlook": "Stable",
+    "required_skills": {
+      "accounting": 5,
+      "excel": 4,
+      "finance": 3,
+      "attention_to_detail": 5,
+      "time_management": 4,
+      "communication": 3
+    }
+  },
+  {
+    "slug": "financial-analyst",
+    "title": "Financial Analyst",
+    "field": "Business and Finance",
+    "description": "Evaluates investments and financial performance to guide decisions.",
+    "riasec": "ICE",
+    "mbti_fit": [
+      "INTJ",
+      "ISTJ",
+      "ENTJ",
+      "ESTJ"
+    ],
+    "sectors": [
+      "Banks and fintech",
+      "Investment",
+      "Corporate"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "finance": 5,
+      "excel": 5,
+      "data_analysis": 4,
+      "economics": 3,
+      "critical_thinking": 4,
+      "communication": 3,
+      "attention_to_detail": 4
+    }
+  },
+  {
+    "slug": "banking-officer",
+    "title": "Banking Officer",
+    "field": "Business and Finance",
+    "description": "Serves customers and manages banking operations and relationships.",
+    "riasec": "ECS",
+    "mbti_fit": [
+      "ESTJ",
+      "ISFJ",
+      "ESFJ",
+      "ENFJ"
+    ],
+    "sectors": [
+      "Banks and fintech"
+    ],
+    "growth_outlook": "Stable",
+    "required_skills": {
+      "finance": 3,
+      "sales": 4,
+      "communication": 5,
+      "accounting": 3,
+      "attention_to_detail": 4,
+      "empathy": 3
+    }
+  },
+  {
+    "slug": "economist",
+    "title": "Economist",
+    "field": "Business and Finance",
+    "description": "Studies economic trends and advises on policy and strategy.",
+    "riasec": "IEC",
+    "mbti_fit": [
+      "INTJ",
+      "INTP",
+      "ENTJ",
+      "INFJ"
+    ],
+    "sectors": [
+      "Government",
+      "Research",
+      "Banks and fintech"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "economics": 5,
+      "statistics": 4,
+      "research_methods": 4,
+      "critical_thinking": 5,
+      "communication": 3,
+      "data_analysis": 3
+    }
+  },
+  {
+    "slug": "hr-manager",
+    "title": "HR Manager",
+    "field": "Business and Finance",
+    "description": "Recruits, develops and supports an organization's people.",
+    "riasec": "SEC",
+    "mbti_fit": [
+      "ENFJ",
+      "ESFJ",
+      "ESTJ",
+      "ISFJ"
+    ],
+    "sectors": [
+      "Corporate",
+      "Banks and fintech",
+      "Telecom"
+    ],
+    "growth_outlook": "Stable",
+    "required_skills": {
+      "hr_management": 5,
+      "communication": 5,
+      "empathy": 4,
+      "leadership": 3,
+      "negotiation": 3,
+      "time_management": 3
+    }
+  },
+  {
+    "slug": "sales-manager",
+    "title": "Sales Manager",
+    "field": "Business and Finance",
+    "description": "Leads sales teams and drives revenue and client relationships.",
+    "riasec": "ECS",
+    "mbti_fit": [
+      "ESTP",
+      "ENTJ",
+      "ESFP",
+      "ENFJ"
+    ],
+    "sectors": [
+      "Corporate",
+      "Telecom",
+      "FMCG"
+    ],
+    "growth_outlook": "Stable",
+    "required_skills": {
+      "sales": 5,
+      "negotiation": 5,
+      "communication": 5,
+      "leadership": 4,
+      "adaptability": 3,
+      "time_management": 3
+    }
+  },
+  {
+    "slug": "supply-chain-analyst",
+    "title": "Supply Chain Analyst",
+    "field": "Business and Finance",
+    "description": "Optimizes sourcing, inventory and delivery flows.",
+    "riasec": "CIE",
+    "mbti_fit": [
+      "ISTJ",
+      "ESTJ",
+      "INTJ",
+      "ISFJ"
+    ],
+    "sectors": [
+      "Manufacturing",
+      "FMCG",
+      "E-commerce"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "supply_chain": 5,
+      "excel": 4,
+      "data_analysis": 3,
+      "problem_solving": 4,
+      "attention_to_detail": 4,
+      "communication": 3
+    }
+  },
+  {
+    "slug": "management-consultant",
+    "title": "Management Consultant",
+    "field": "Business and Finance",
+    "description": "Advises organizations on strategy, operations and change.",
+    "riasec": "ECI",
+    "mbti_fit": [
+      "ENTJ",
+      "INTJ",
+      "ENTP",
+      "ENFJ"
+    ],
+    "sectors": [
+      "Consulting",
+      "Corporate"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "business_analysis": 4,
+      "critical_thinking": 5,
+      "communication": 5,
+      "excel": 3,
+      "leadership": 3,
+      "problem_solving": 5,
+      "public_speaking": 3
+    }
+  },
+  {
+    "slug": "operations-manager",
+    "title": "Operations Manager",
+    "field": "Business and Finance",
+    "description": "Runs day-to-day operations and keeps processes efficient.",
+    "riasec": "ECR",
+    "mbti_fit": [
+      "ESTJ",
+      "ISTJ",
+      "ENTJ",
+      "ESTP"
+    ],
+    "sectors": [
+      "Manufacturing",
+      "Corporate",
+      "Logistics"
+    ],
+    "growth_outlook": "Stable",
+    "required_skills": {
+      "project_management": 4,
+      "leadership": 5,
+      "supply_chain": 3,
+      "communication": 4,
+      "problem_solving": 4,
+      "time_management": 4
+    }
+  },
+  {
+    "slug": "entrepreneur",
+    "title": "Entrepreneur",
+    "field": "Business and Finance",
+    "description": "Starts and grows a business around an opportunity.",
+    "riasec": "ECA",
+    "mbti_fit": [
+      "ENTP",
+      "ENTJ",
+      "ESTP",
+      "ENFP"
+    ],
+    "sectors": [
+      "Startups",
+      "Own business"
+    ],
+    "growth_outlook": "Varies",
+    "required_skills": {
+      "business_analysis": 3,
+      "sales": 4,
+      "leadership": 4,
+      "finance": 3,
+      "creativity": 4,
+      "adaptability": 5,
+      "negotiation": 4,
+      "communication": 4
+    }
+  },
+  {
+    "slug": "electrical-engineer",
+    "title": "Electrical Engineer",
+    "field": "Engineering",
+    "description": "Designs and maintains electrical systems and power equipment.",
+    "riasec": "RIC",
+    "mbti_fit": [
+      "ISTJ",
+      "INTJ",
+      "ISTP",
+      "INTP"
+    ],
+    "sectors": [
+      "Power utilities",
+      "Manufacturing",
+      "Telecom"
+    ],
+    "growth_outlook": "Stable",
+    "required_skills": {
+      "circuit_design": 5,
+      "cad": 3,
+      "problem_solving": 4,
+      "attention_to_detail": 4,
+      "teamwork": 3,
+      "project_management": 2
+    }
+  },
+  {
+    "slug": "mechanical-engineer",
+    "title": "Mechanical Engineer",
+    "field": "Engineering",
+    "description": "Designs mechanical systems, machines and manufacturing processes.",
+    "riasec": "RIC",
+    "mbti_fit": [
+      "ISTP",
+      "ISTJ",
+      "INTJ",
+      "ESTP"
+    ],
+    "sectors": [
+      "Manufacturing",
+      "Energy",
+      "Automotive"
+    ],
+    "growth_outlook": "Stable",
+    "required_skills": {
+      "mechanical_design": 5,
+      "cad": 4,
+      "problem_solving": 4,
+      "attention_to_detail": 4,
+      "teamwork": 3,
+      "project_management": 2
+    }
+  },
+  {
+    "slug": "civil-engineer",
+    "title": "Civil Engineer",
+    "field": "Engineering",
+    "description": "Plans and oversees buildings, roads and infrastructure.",
+    "riasec": "RIE",
+    "mbti_fit": [
+      "ISTJ",
+      "ESTJ",
+      "ISTP",
+      "INTJ"
+    ],
+    "sectors": [
+      "Construction",
+      "Government",
+      "Consulting"
+    ],
+    "growth_outlook": "Stable",
+    "required_skills": {
+      "civil_design": 5,
+      "cad": 4,
+      "construction_mgmt": 3,
+      "problem_solving": 4,
+      "attention_to_detail": 4,
+      "teamwork": 3
+    }
+  },
+  {
+    "slug": "embedded-systems-engineer",
+    "title": "Embedded Systems Engineer",
+    "field": "Engineering",
+    "description": "Builds software and hardware for devices and machines.",
+    "riasec": "RIC",
+    "mbti_fit": [
+      "INTP",
+      "ISTP",
+      "INTJ",
+      "ISTJ"
+    ],
+    "sectors": [
+      "Electronics",
+      "Telecom",
+      "Automotive"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "embedded": 5,
+      "circuit_design": 4,
+      "programming": 4,
+      "problem_solving": 5,
+      "attention_to_detail": 4
+    }
+  },
+  {
+    "slug": "telecom-engineer",
+    "title": "Telecommunications Engineer",
+    "field": "Engineering",
+    "description": "Designs and optimizes communication networks.",
+    "riasec": "RIC",
+    "mbti_fit": [
+      "ISTJ",
+      "INTJ",
+      "ISTP",
+      "ENTJ"
+    ],
+    "sectors": [
+      "Telecom"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "networking": 5,
+      "circuit_design": 3,
+      "problem_solving": 4,
+      "attention_to_detail": 4,
+      "teamwork": 3
+    }
+  },
+  {
+    "slug": "industrial-engineer",
+    "title": "Industrial Engineer",
+    "field": "Engineering",
+    "description": "Improves efficiency of systems, factories and workflows.",
+    "riasec": "ICR",
+    "mbti_fit": [
+      "ISTJ",
+      "ESTJ",
+      "INTJ",
+      "ENTJ"
+    ],
+    "sectors": [
+      "Manufacturing",
+      "Logistics"
+    ],
+    "growth_outlook": "Stable",
+    "required_skills": {
+      "supply_chain": 3,
+      "project_management": 3,
+      "data_analysis": 3,
+      "problem_solving": 5,
+      "critical_thinking": 4,
+      "teamwork": 4
+    }
+  },
+  {
+    "slug": "construction-manager",
+    "title": "Construction Manager",
+    "field": "Engineering",
+    "description": "Directs construction projects on time, on budget and to spec.",
+    "riasec": "ERC",
+    "mbti_fit": [
+      "ESTJ",
+      "ENTJ",
+      "ISTJ",
+      "ESTP"
+    ],
+    "sectors": [
+      "Construction",
+      "Real estate"
+    ],
+    "growth_outlook": "Stable",
+    "required_skills": {
+      "construction_mgmt": 5,
+      "project_management": 4,
+      "leadership": 4,
+      "civil_design": 3,
+      "negotiation": 3,
+      "time_management": 4
+    }
+  },
+  {
+    "slug": "general-physician",
+    "title": "Doctor (General Physician)",
+    "field": "Healthcare",
+    "description": "Diagnoses and treats illness and promotes patient health.",
+    "riasec": "ISE",
+    "mbti_fit": [
+      "ISFJ",
+      "INFJ",
+      "ISTJ",
+      "ENFJ"
+    ],
+    "sectors": [
+      "Hospitals",
+      "Clinics",
+      "Public health"
+    ],
+    "growth_outlook": "Stable",
+    "required_skills": {
+      "clinical_knowledge": 5,
+      "patient_care": 5,
+      "empathy": 5,
+      "critical_thinking": 4,
+      "communication": 4,
+      "attention_to_detail": 5
+    }
+  },
+  {
+    "slug": "pharmacist",
+    "title": "Pharmacist",
+    "field": "Healthcare",
+    "description": "Prepares and advises on medicines and their safe use.",
+    "riasec": "ICS",
+    "mbti_fit": [
+      "ISTJ",
+      "ISFJ",
+      "INTJ",
+      "ESTJ"
+    ],
+    "sectors": [
+      "Pharmacies",
+      "Pharma industry",
+      "Hospitals"
+    ],
+    "growth_outlook": "Stable",
+    "required_skills": {
+      "pharmacology": 5,
+      "attention_to_detail": 5,
+      "patient_care": 3,
+      "communication": 4,
+      "lab_skills": 3
+    }
+  },
+  {
+    "slug": "nurse",
+    "title": "Nurse",
+    "field": "Healthcare",
+    "description": "Provides hands-on patient care and supports treatment.",
+    "riasec": "SIR",
+    "mbti_fit": [
+      "ISFJ",
+      "ESFJ",
+      "INFJ",
+      "ENFJ"
+    ],
+    "sectors": [
+      "Hospitals",
+      "Clinics"
+    ],
+    "growth_outlook": "Stable",
+    "required_skills": {
+      "patient_care": 5,
+      "empathy": 5,
+      "clinical_knowledge": 3,
+      "teamwork": 4,
+      "time_management": 4,
+      "attention_to_detail": 4
+    }
+  },
+  {
+    "slug": "medical-lab-technologist",
+    "title": "Medical Lab Technologist",
+    "field": "Healthcare",
+    "description": "Runs laboratory tests that support diagnosis and treatment.",
+    "riasec": "IRC",
+    "mbti_fit": [
+      "ISTJ",
+      "ISFJ",
+      "INTP",
+      "ISTP"
+    ],
+    "sectors": [
+      "Hospitals",
+      "Diagnostic labs"
+    ],
+    "growth_outlook": "Stable",
+    "required_skills": {
+      "lab_skills": 5,
+      "clinical_knowledge": 3,
+      "attention_to_detail": 5,
+      "time_management": 3,
+      "teamwork": 3
+    }
+  },
+  {
+    "slug": "clinical-psychologist",
+    "title": "Clinical Psychologist",
+    "field": "Healthcare",
+    "description": "Assesses and supports mental health through therapy and counseling.",
+    "riasec": "SIA",
+    "mbti_fit": [
+      "INFJ",
+      "INFP",
+      "ENFJ",
+      "ISFJ"
+    ],
+    "sectors": [
+      "Clinics",
+      "Hospitals",
+      "Private practice"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "empathy": 5,
+      "communication": 5,
+      "research_methods": 3,
+      "critical_thinking": 4,
+      "patient_care": 3,
+      "attention_to_detail": 3
+    }
+  },
+  {
+    "slug": "public-health-officer",
+    "title": "Public Health Officer",
+    "field": "Healthcare",
+    "description": "Plans and runs programs that improve community health.",
+    "riasec": "SIE",
+    "mbti_fit": [
+      "ENFJ",
+      "ESFJ",
+      "INFJ",
+      "ISFJ"
+    ],
+    "sectors": [
+      "Government",
+      "NGOs",
+      "Health organizations"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "research_methods": 4,
+      "statistics": 3,
+      "communication": 4,
+      "project_management": 3,
+      "empathy": 4,
+      "clinical_knowledge": 3
+    }
+  },
+  {
+    "slug": "school-teacher",
+    "title": "School Teacher",
+    "field": "Education",
+    "description": "Teaches and mentors students in a school setting.",
+    "riasec": "SAE",
+    "mbti_fit": [
+      "ESFJ",
+      "ENFJ",
+      "ISFJ",
+      "INFJ"
+    ],
+    "sectors": [
+      "Schools"
+    ],
+    "growth_outlook": "Stable",
+    "required_skills": {
+      "teaching": 5,
+      "communication": 5,
+      "empathy": 4,
+      "time_management": 3,
+      "creativity": 3,
+      "public_speaking": 3
+    }
+  },
+  {
+    "slug": "university-lecturer",
+    "title": "University Lecturer",
+    "field": "Education",
+    "description": "Teaches and researches at a university.",
+    "riasec": "ISA",
+    "mbti_fit": [
+      "INTJ",
+      "INTP",
+      "INFJ",
+      "ENTJ"
+    ],
+    "sectors": [
+      "Universities",
+      "Research"
+    ],
+    "growth_outlook": "Stable",
+    "required_skills": {
+      "teaching": 4,
+      "research_methods": 5,
+      "public_speaking": 4,
+      "critical_thinking": 5,
+      "communication": 4,
+      "content_writing": 3
+    }
+  },
+  {
+    "slug": "curriculum-designer",
+    "title": "Curriculum Designer",
+    "field": "Education",
+    "description": "Designs learning programs and instructional material.",
+    "riasec": "AIS",
+    "mbti_fit": [
+      "INFJ",
+      "INTJ",
+      "ENFJ",
+      "ISFJ"
+    ],
+    "sectors": [
+      "Schools",
+      "EdTech",
+      "Training providers"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "curriculum_design": 5,
+      "teaching": 3,
+      "content_writing": 4,
+      "creativity": 4,
+      "research_methods": 3,
+      "attention_to_detail": 3
+    }
+  },
+  {
+    "slug": "education-counselor",
+    "title": "Educational Counselor",
+    "field": "Education",
+    "description": "Guides students on academic and career choices.",
+    "riasec": "SEA",
+    "mbti_fit": [
+      "ENFJ",
+      "INFJ",
+      "ESFJ",
+      "INFP"
+    ],
+    "sectors": [
+      "Schools",
+      "Universities",
+      "Consultancies"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "empathy": 5,
+      "communication": 5,
+      "teaching": 3,
+      "critical_thinking": 3,
+      "research_methods": 2,
+      "time_management": 3
+    }
+  },
+  {
+    "slug": "graphic-designer",
+    "title": "Graphic Designer",
+    "field": "Creative and Media",
+    "description": "Creates visual identities, layouts and marketing material.",
+    "riasec": "AEI",
+    "mbti_fit": [
+      "ISFP",
+      "INFP",
+      "ENFP",
+      "INFJ"
+    ],
+    "sectors": [
+      "Agencies",
+      "Media",
+      "Freelance"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "graphic_design": 5,
+      "creativity": 5,
+      "communication": 3,
+      "attention_to_detail": 4,
+      "time_management": 3,
+      "ui_design": 2
+    }
+  },
+  {
+    "slug": "content-writer",
+    "title": "Content Writer",
+    "field": "Creative and Media",
+    "description": "Writes articles, copy and web content for audiences.",
+    "riasec": "AEC",
+    "mbti_fit": [
+      "INFP",
+      "INFJ",
+      "ENFP",
+      "INTP"
+    ],
+    "sectors": [
+      "Media",
+      "Agencies",
+      "Freelance"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "content_writing": 5,
+      "creativity": 4,
+      "research_methods": 3,
+      "seo": 3,
+      "communication": 4,
+      "time_management": 3
+    }
+  },
+  {
+    "slug": "video-editor",
+    "title": "Video Editor",
+    "field": "Creative and Media",
+    "description": "Edits footage into polished videos for media and marketing.",
+    "riasec": "AR",
+    "mbti_fit": [
+      "ISFP",
+      "INFP",
+      "ISTP",
+      "ENFP"
+    ],
+    "sectors": [
+      "Media",
+      "Agencies",
+      "Freelance"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "video_editing": 5,
+      "creativity": 4,
+      "attention_to_detail": 4,
+      "time_management": 4,
+      "communication": 2
+    }
+  },
+  {
+    "slug": "journalist",
+    "title": "Journalist",
+    "field": "Creative and Media",
+    "description": "Researches and reports news and stories for the public.",
+    "riasec": "AES",
+    "mbti_fit": [
+      "ENFP",
+      "ENTP",
+      "INFJ",
+      "ENFJ"
+    ],
+    "sectors": [
+      "Media"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "content_writing": 5,
+      "research_methods": 4,
+      "communication": 5,
+      "critical_thinking": 4,
+      "public_speaking": 3,
+      "adaptability": 4
+    }
+  },
+  {
+    "slug": "animator",
+    "title": "Animator and Motion Designer",
+    "field": "Creative and Media",
+    "description": "Brings stories and products to life through animation.",
+    "riasec": "AIR",
+    "mbti_fit": [
+      "INFP",
+      "ISFP",
+      "INTP",
+      "ENFP"
+    ],
+    "sectors": [
+      "Studios",
+      "Agencies",
+      "Freelance"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "video_editing": 4,
+      "graphic_design": 4,
+      "creativity": 5,
+      "attention_to_detail": 4,
+      "time_management": 3
+    }
+  },
+  {
+    "slug": "freelance-developer",
+    "title": "Freelance Developer",
+    "field": "Information Technology",
+    "description": "Builds software for clients independently across projects.",
+    "riasec": "IEA",
+    "mbti_fit": [
+      "INTP",
+      "ENTP",
+      "ISTP",
+      "INTJ"
+    ],
+    "sectors": [
+      "Freelance",
+      "Startups"
+    ],
+    "growth_outlook": "High",
+    "required_skills": {
+      "programming": 4,
+      "web_dev": 4,
+      "communication": 4,
+      "time_management": 5,
+      "sales": 3,
+      "adaptability": 4,
+      "problem_solving": 4
+    }
+  },
+  {
+    "slug": "lawyer",
+    "title": "Lawyer",
+    "field": "Public Service and Law",
+    "description": "Advises and represents clients on legal matters.",
+    "riasec": "ESI",
+    "mbti_fit": [
+      "ENTJ",
+      "INTJ",
+      "ESTJ",
+      "ENTP"
+    ],
+    "sectors": [
+      "Law firms",
+      "Corporate",
+      "Courts"
+    ],
+    "growth_outlook": "Stable",
+    "required_skills": {
+      "law_basics": 5,
+      "communication": 5,
+      "critical_thinking": 5,
+      "negotiation": 4,
+      "research_methods": 4,
+      "public_speaking": 4
+    }
+  },
+  {
+    "slug": "civil-servant",
+    "title": "Civil Servant",
+    "field": "Public Service and Law",
+    "description": "Administers public policy and services in government.",
+    "riasec": "ECS",
+    "mbti_fit": [
+      "ESTJ",
+      "ENTJ",
+      "ISTJ",
+      "ENFJ"
+    ],
+    "sectors": [
+      "Government"
+    ],
+    "growth_outlook": "Stable",
+    "required_skills": {
+      "leadership": 4,
+      "communication": 4,
+      "law_basics": 3,
+      "critical_thinking": 4,
+      "time_management": 4,
+      "negotiation": 3
+    }
+  },
+  {
+    "slug": "policy-analyst",
+    "title": "Policy Analyst",
+    "field": "Public Service and Law",
+    "description": "Researches and evaluates public policy options.",
+    "riasec": "IEC",
+    "mbti_fit": [
+      "INTJ",
+      "INTP",
+      "INFJ",
+      "ENTJ"
+    ],
+    "sectors": [
+      "Government",
+      "Think tanks",
+      "NGOs"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "research_methods": 5,
+      "economics": 3,
+      "statistics": 3,
+      "content_writing": 4,
+      "critical_thinking": 5,
+      "communication": 4
+    }
+  },
+  {
+    "slug": "researcher",
+    "title": "Researcher",
+    "field": "Public Service and Law",
+    "description": "Investigates questions and publishes findings in a chosen field.",
+    "riasec": "IAC",
+    "mbti_fit": [
+      "INTP",
+      "INTJ",
+      "INFJ",
+      "INFP"
+    ],
+    "sectors": [
+      "Universities",
+      "Research institutes"
+    ],
+    "growth_outlook": "Medium",
+    "required_skills": {
+      "research_methods": 5,
+      "statistics": 4,
+      "critical_thinking": 5,
+      "content_writing": 4,
+      "attention_to_detail": 4,
+      "time_management": 3
+    }
+  }
+]

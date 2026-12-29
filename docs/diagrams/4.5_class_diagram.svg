@@ -1,0 +1,347 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1700 1850" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#000000">
+  <defs>
+    <!-- Open triangle for inheritance (parent side) -->
+    <marker id="inherit" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="16" markerHeight="16" orient="auto">
+      <path d="M 0 0 L 13 7 L 0 14 z" fill="#FFFFFF" stroke="#000000" stroke-width="1.2"/>
+    </marker>
+    <!-- Open diamond for aggregation -->
+    <marker id="aggregation" viewBox="0 0 20 10" refX="0" refY="5" markerWidth="18" markerHeight="12" orient="auto">
+      <path d="M 0 5 L 10 0 L 20 5 L 10 10 z" fill="#FFFFFF" stroke="#000000" stroke-width="1.2"/>
+    </marker>
+    <style>
+      .cls   { fill: #FFFFFF; stroke: #000000; stroke-width: 1.5; }
+      .sep   { stroke: #000000; stroke-width: 1; }
+      .rel   { stroke: #000000; stroke-width: 1.2; fill: none; }
+      .ttl   { font-weight: bold; font-size: 15px; text-anchor: middle; }
+      .ttlI  { font-weight: bold; font-size: 15px; font-style: italic; text-anchor: middle; }
+      .atr   { font-size: 12px; }
+      .met   { font-size: 12px; }
+      .note  { font-size: 11px; font-style: italic; fill: #4B5563; }
+    </style>
+  </defs>
+
+  <!-- ===================== TITLE ===================== -->
+  <text x="850" y="50" text-anchor="middle" font-size="22" font-weight="bold">Class Diagram for CareerIQ</text>
+  <text x="850" y="75" text-anchor="middle" font-size="13" fill="#4B5563">Career Recommendation &amp; Skills Gap Analysis System — All 10 Phases</text>
+
+  <!-- ===================== ROW 1 : USER (base class) ===================== -->
+  <!-- User class at center-top -->
+  <rect x="720" y="110" width="260" height="260" class="cls"/>
+  <text x="850" y="135" class="ttlI">User</text>
+  <line x1="720" y1="150" x2="980" y2="150" class="sep"/>
+  <text x="730" y="170" class="atr">- id: ObjectId</text>
+  <text x="730" y="188" class="atr">- name: str</text>
+  <text x="730" y="206" class="atr">- email: str</text>
+  <text x="730" y="224" class="atr">- passwordHash: str (Argon2id)</text>
+  <text x="730" y="242" class="atr">- role: str [student | admin]</text>
+  <text x="730" y="260" class="atr">- isActive: bool</text>
+  <text x="730" y="278" class="atr">- createdAt: datetime</text>
+  <line x1="720" y1="290" x2="980" y2="290" class="sep"/>
+  <text x="730" y="310" class="met">+ signup()</text>
+  <text x="730" y="328" class="met">+ login()</text>
+  <text x="730" y="346" class="met">+ logout()</text>
+  <text x="730" y="364" class="met">+ changePassword()</text>
+
+  <!-- RefreshToken (Phase 2 - auth support) -->
+  <rect x="140" y="140" width="260" height="200" class="cls"/>
+  <text x="270" y="165" class="ttl">RefreshToken</text>
+  <line x1="140" y1="180" x2="400" y2="180" class="sep"/>
+  <text x="150" y="200" class="atr">- userId: ObjectId</text>
+  <text x="150" y="218" class="atr">- tokenHash: str (SHA-256)</text>
+  <text x="150" y="236" class="atr">- expiresAt: datetime</text>
+  <text x="150" y="254" class="atr">- revoked: bool</text>
+  <line x1="140" y1="268" x2="400" y2="268" class="sep"/>
+  <text x="150" y="288" class="met">+ rotate()</text>
+  <text x="150" y="306" class="met">+ revoke()</text>
+  <text x="150" y="324" class="met">+ verify()</text>
+
+  <!-- ===================== ROW 2 : STUDENT & ADMIN (extend User) ===================== -->
+  <!-- Student class -->
+  <rect x="420" y="430" width="260" height="240" class="cls"/>
+  <text x="550" y="455" class="ttl">Student</text>
+  <line x1="420" y1="470" x2="680" y2="470" class="sep"/>
+  <text x="430" y="490" class="atr">- interests: str[]</text>
+  <text x="430" y="508" class="atr">- education: str</text>
+  <text x="430" y="526" class="atr">- currentSkills: Map&lt;skill, lvl&gt;</text>
+  <text x="430" y="544" class="atr">- careerGoal: str</text>
+  <text x="430" y="562" class="atr">- assessmentProgress: Dict</text>
+  <line x1="420" y1="575" x2="680" y2="575" class="sep"/>
+  <text x="430" y="595" class="met">+ updateProfile()</text>
+  <text x="430" y="613" class="met">+ viewDashboard()</text>
+  <text x="430" y="631" class="met">+ takeAssessment()</text>
+  <text x="430" y="649" class="met">+ selectCareer()</text>
+
+  <!-- Admin class -->
+  <rect x="1240" y="430" width="260" height="240" class="cls"/>
+  <text x="1370" y="455" class="ttl">Admin</text>
+  <line x1="1240" y1="470" x2="1500" y2="470" class="sep"/>
+  <text x="1250" y="490" class="atr">- permissions: str[]</text>
+  <text x="1250" y="508" class="atr">- lastLoginAt: datetime</text>
+  <line x1="1240" y1="520" x2="1500" y2="520" class="sep"/>
+  <text x="1250" y="540" class="met">+ viewPlatformStats()</text>
+  <text x="1250" y="558" class="met">+ manageUsers()</text>
+  <text x="1250" y="576" class="met">+ toggleActive()</text>
+  <text x="1250" y="594" class="met">+ changeRole()</text>
+  <text x="1250" y="612" class="met">+ manageCatalog()</text>
+  <text x="1250" y="630" class="met">+ deleteUser()</text>
+
+  <!-- ===================== ROW 3 : ASSESSMENT · QUESTION · CAREER · SKILL ===================== -->
+  <!-- Assessment class -->
+  <rect x="60" y="730" width="260" height="240" class="cls"/>
+  <text x="190" y="755" class="ttl">Assessment</text>
+  <line x1="60" y1="770" x2="320" y2="770" class="sep"/>
+  <text x="70" y="790" class="atr">- id: ObjectId</text>
+  <text x="70" y="808" class="atr">- userId: ObjectId</text>
+  <text x="70" y="826" class="atr">- type: [MBTI|Skills|RIASEC]</text>
+  <text x="70" y="844" class="atr">- answers: Map</text>
+  <text x="70" y="862" class="atr">- score: Dict</text>
+  <text x="70" y="880" class="atr">- completedAt: datetime</text>
+  <line x1="60" y1="893" x2="320" y2="893" class="sep"/>
+  <text x="70" y="913" class="met">+ start()</text>
+  <text x="70" y="931" class="met">+ saveProgress() (2s debounce)</text>
+  <text x="70" y="949" class="met">+ submitAndScore()</text>
+
+  <!-- Question class -->
+  <rect x="380" y="730" width="260" height="220" class="cls"/>
+  <text x="510" y="755" class="ttl">Question</text>
+  <line x1="380" y1="770" x2="640" y2="770" class="sep"/>
+  <text x="390" y="790" class="atr">- id: str</text>
+  <text x="390" y="808" class="atr">- type: [personality|skills|</text>
+  <text x="390" y="826" class="atr">            interests|interview]</text>
+  <text x="390" y="844" class="atr">- text: str</text>
+  <text x="390" y="862" class="atr">- options: str[]</text>
+  <text x="390" y="880" class="atr">- weights: Dict</text>
+  <line x1="380" y1="893" x2="640" y2="893" class="sep"/>
+  <text x="390" y="913" class="met">+ getBank()</text>
+  <text x="390" y="931" class="met">+ validate()</text>
+
+  <!-- Career class -->
+  <rect x="800" y="730" width="260" height="240" class="cls"/>
+  <text x="930" y="755" class="ttl">Career</text>
+  <line x1="800" y1="770" x2="1060" y2="770" class="sep"/>
+  <text x="810" y="790" class="atr">- code: str</text>
+  <text x="810" y="808" class="atr">- title: str</text>
+  <text x="810" y="826" class="atr">- requiredSkills: Map</text>
+  <text x="810" y="844" class="atr">- personalityFit: str (MBTI)</text>
+  <text x="810" y="862" class="atr">- riasecCode: str</text>
+  <text x="810" y="880" class="atr">- salaryBand: str</text>
+  <line x1="800" y1="893" x2="1060" y2="893" class="sep"/>
+  <text x="810" y="913" class="met">+ getRequirements()</text>
+  <text x="810" y="931" class="met">+ matchScore(user)</text>
+  <text x="810" y="949" class="met">+ getTopMatches()</text>
+
+  <!-- Skill class -->
+  <rect x="1120" y="730" width="260" height="200" class="cls"/>
+  <text x="1250" y="755" class="ttl">Skill</text>
+  <line x1="1120" y1="770" x2="1380" y2="770" class="sep"/>
+  <text x="1130" y="790" class="atr">- code: str</text>
+  <text x="1130" y="808" class="atr">- name: str</text>
+  <text x="1130" y="826" class="atr">- category: str</text>
+  <text x="1130" y="844" class="atr">- difficulty: int [1-5]</text>
+  <line x1="1120" y1="858" x2="1380" y2="858" class="sep"/>
+  <text x="1130" y="878" class="met">+ getLevel(userId)</text>
+  <text x="1130" y="896" class="met">+ compareLevels()</text>
+
+  <!-- ===================== ROW 4 : RECOMMENDATION · SKILLGAP · ROADMAP · INTERVIEW ===================== -->
+  <!-- Recommendation class -->
+  <rect x="60" y="1020" width="260" height="230" class="cls"/>
+  <text x="190" y="1045" class="ttl">Recommendation</text>
+  <line x1="60" y1="1060" x2="320" y2="1060" class="sep"/>
+  <text x="70" y="1080" class="atr">- userId: ObjectId</text>
+  <text x="70" y="1098" class="atr">- rankedCareers: list</text>
+  <text x="70" y="1116" class="atr">- scores: Dict</text>
+  <text x="70" y="1134" class="atr">   (Skills 40 · Pers 25 ·</text>
+  <text x="70" y="1152" class="atr">     Int 25 · Interview 10)</text>
+  <text x="70" y="1170" class="atr">- explanations: Dict</text>
+  <line x1="60" y1="1183" x2="320" y2="1183" class="sep"/>
+  <text x="70" y="1203" class="met">+ computeWeighted()</text>
+  <text x="70" y="1221" class="met">+ rank()</text>
+  <text x="70" y="1239" class="met">+ buildExplanation()</text>
+
+  <!-- SkillGap class -->
+  <rect x="380" y="1020" width="260" height="210" class="cls"/>
+  <text x="510" y="1045" class="ttl">SkillGap</text>
+  <line x1="380" y1="1060" x2="640" y2="1060" class="sep"/>
+  <text x="390" y="1080" class="atr">- userId: ObjectId</text>
+  <text x="390" y="1098" class="atr">- targetCareer: str</text>
+  <text x="390" y="1116" class="atr">- currentLevels: Dict</text>
+  <text x="390" y="1134" class="atr">- requiredLevels: Dict</text>
+  <text x="390" y="1152" class="atr">- gaps: Dict</text>
+  <line x1="380" y1="1165" x2="640" y2="1165" class="sep"/>
+  <text x="390" y="1185" class="met">+ computeGaps()</text>
+  <text x="390" y="1203" class="met">+ getBreakdown()</text>
+  <text x="390" y="1221" class="met">+ prioritize()</text>
+
+  <!-- Roadmap class -->
+  <rect x="700" y="1020" width="260" height="220" class="cls"/>
+  <text x="830" y="1045" class="ttl">Roadmap</text>
+  <line x1="700" y1="1060" x2="960" y2="1060" class="sep"/>
+  <text x="710" y="1080" class="atr">- userId: ObjectId</text>
+  <text x="710" y="1098" class="atr">- careerCode: str</text>
+  <text x="710" y="1116" class="atr">- steps: Step[]</text>
+  <text x="710" y="1134" class="atr">- completedSteps: str[]</text>
+  <text x="710" y="1152" class="atr">- progressPct: float</text>
+  <line x1="700" y1="1165" x2="960" y2="1165" class="sep"/>
+  <text x="710" y="1185" class="met">+ build()</text>
+  <text x="710" y="1203" class="met">+ trackStep()</text>
+  <text x="710" y="1221" class="met">+ getProgress()</text>
+
+  <!-- InterviewSession class -->
+  <rect x="1020" y="1020" width="260" height="240" class="cls"/>
+  <text x="1150" y="1045" class="ttl">InterviewSession</text>
+  <line x1="1020" y1="1060" x2="1280" y2="1060" class="sep"/>
+  <text x="1030" y="1080" class="atr">- sessionId: ObjectId</text>
+  <text x="1030" y="1098" class="atr">- userId: ObjectId</text>
+  <text x="1030" y="1116" class="atr">- category: str</text>
+  <text x="1030" y="1134" class="atr">- questions: Question[]</text>
+  <text x="1030" y="1152" class="atr">- answers: Transcript[]</text>
+  <text x="1030" y="1170" class="atr">- scores: Dict</text>
+  <line x1="1020" y1="1183" x2="1280" y2="1183" class="sep"/>
+  <text x="1030" y="1203" class="met">+ start()</text>
+  <text x="1030" y="1221" class="met">+ recordAnswer()</text>
+  <text x="1030" y="1239" class="met">+ scoreSession()</text>
+  <text x="1030" y="1257" class="met">+ save()</text>
+
+  <!-- ===================== ROW 5 : REPORT · NUMEROLOGYPROFILE ===================== -->
+  <!-- Report class -->
+  <rect x="340" y="1330" width="260" height="230" class="cls"/>
+  <text x="470" y="1355" class="ttl">Report</text>
+  <line x1="340" y1="1370" x2="600" y2="1370" class="sep"/>
+  <text x="350" y="1390" class="atr">- reportId: ObjectId</text>
+  <text x="350" y="1408" class="atr">- userId: ObjectId</text>
+  <text x="350" y="1426" class="atr">- sections: Section[8]</text>
+  <text x="350" y="1444" class="atr">- pdfBytes: bytes</text>
+  <text x="350" y="1462" class="atr">- generatedAt: datetime</text>
+  <line x1="340" y1="1475" x2="600" y2="1475" class="sep"/>
+  <text x="350" y="1495" class="met">+ collectData()</text>
+  <text x="350" y="1513" class="met">+ buildPDF() (reportlab)</text>
+  <text x="350" y="1531" class="met">+ save()</text>
+  <text x="350" y="1549" class="met">+ download()</text>
+
+  <!-- NumerologyProfile (ISOLATED) class -->
+  <rect x="1040" y="1330" width="260" height="250" class="cls"/>
+  <text x="1170" y="1355" class="ttl">NumerologyProfile</text>
+  <text x="1170" y="1370" text-anchor="middle" class="note">&lt;&lt; ISOLATED &gt;&gt;</text>
+  <line x1="1040" y1="1380" x2="1300" y2="1380" class="sep"/>
+  <text x="1050" y="1400" class="atr">- userId: ObjectId</text>
+  <text x="1050" y="1418" class="atr">- birthDate: date</text>
+  <text x="1050" y="1436" class="atr">- fullName: str</text>
+  <text x="1050" y="1454" class="atr">- lifePath, destiny: int</text>
+  <text x="1050" y="1472" class="atr">- soulUrge, personality: int</text>
+  <text x="1050" y="1490" class="atr">- birthDay: int</text>
+  <line x1="1040" y1="1503" x2="1300" y2="1503" class="sep"/>
+  <text x="1050" y="1523" class="met">+ calculateNumbers()</text>
+  <text x="1050" y="1541" class="met">+ reduceToDigit()</text>
+  <text x="1050" y="1559" class="met">+ getPersonalYear()</text>
+  <text x="1050" y="1577" class="met">+ getCareerInsights()</text>
+
+  <!-- ===================== RELATIONSHIPS ===================== -->
+
+  <!-- 1. Student -|> User (inheritance) -->
+  <polyline points="550,430 550,400 720,400 720,370" class="rel" marker-end="url(#inherit)"/>
+
+  <!-- 2. Admin -|> User (inheritance) -->
+  <polyline points="1370,430 1370,400 980,400 980,370" class="rel" marker-end="url(#inherit)"/>
+
+  <!-- 3. User ◇- RefreshToken (aggregation: 1 user has many tokens) -->
+  <line x1="400" y1="240" x2="720" y2="240" class="rel" marker-start="url(#aggregation)"/>
+  <text x="560" y="233" text-anchor="middle" class="note">1 ..  *</text>
+
+  <!-- 4. Student ◇- Assessment -->
+  <polyline points="190,730 190,700 420,700 420,580" class="rel" marker-end="url(#aggregation)"/>
+  <text x="215" y="693" class="note">0..*</text>
+
+  <!-- 5. Assessment ◇- Question (composition) -->
+  <line x1="320" y1="840" x2="380" y2="840" class="rel" marker-start="url(#aggregation)"/>
+  <text x="340" y="833" text-anchor="middle" class="note">1..*</text>
+
+  <!-- 6. Student ◇- Recommendation -->
+  <polyline points="190,1020 190,990 400,990 400,670" class="rel" marker-end="url(#aggregation)"/>
+  <text x="215" y="985" class="note">0..1</text>
+
+  <!-- 7. Student ◇- SkillGap -->
+  <polyline points="510,1020 510,690 500,690 500,670" class="rel" marker-end="url(#aggregation)"/>
+  <text x="520" y="985" class="note">0..*</text>
+
+  <!-- 8. Student ◇- Roadmap -->
+  <polyline points="830,1020 830,685 600,685 600,670" class="rel" marker-end="url(#aggregation)"/>
+  <text x="840" y="1010" class="note">0..*</text>
+
+  <!-- 9. Student ◇- InterviewSession -->
+  <polyline points="1150,1020 1150,690 680,690 680,660" class="rel" marker-end="url(#aggregation)"/>
+  <text x="1160" y="1010" class="note">0..*</text>
+
+  <!-- 10. InterviewSession - Question (association) -->
+  <polyline points="1020,1140 980,1140 980,920 640,920 640,900" class="rel" marker-end="url(#aggregation)"/>
+  <text x="648" y="890" class="note">1..*</text>
+
+  <!-- 11. Career ◇- Skill (requires) -->
+  <line x1="1060" y1="820" x2="1120" y2="820" class="rel" marker-start="url(#aggregation)"/>
+  <text x="1090" y="812" text-anchor="middle" class="note">1..*</text>
+
+  <!-- 12. Recommendation - Career (ranks) -->
+  <polyline points="320,1150 710,1150 710,970" class="rel" marker-end="url(#aggregation)"/>
+  <text x="520" y="1142" class="note">ranks 1..*</text>
+
+  <!-- 13. SkillGap - Career (targets) -->
+  <polyline points="640,1080 780,1080 780,970" class="rel" marker-end="url(#aggregation)"/>
+  <text x="680" y="1072" class="note">for</text>
+
+  <!-- 14. Roadmap - Career (for) -->
+  <polyline points="870,1020 870,985 850,985 850,970" class="rel"/>
+  <text x="880" y="1000" class="note">for</text>
+
+  <!-- 15. Student ◇- Report -->
+  <polyline points="470,1330 470,690 580,690 580,670" class="rel" marker-end="url(#aggregation)"/>
+  <text x="480" y="1320" class="note">0..*</text>
+
+  <!-- 16. Student ◇- NumerologyProfile (dashed = isolated) -->
+  <polyline points="1170,1330 1170,700 660,700 660,670" class="rel" stroke-dasharray="5,4" marker-end="url(#aggregation)"/>
+  <text x="1180" y="1320" class="note">0..1 (isolated)</text>
+
+  <!-- ===================== LEGEND ===================== -->
+  <rect x="1420" y="1330" width="250" height="280" fill="#FAFAFA" stroke="#9CA3AF" stroke-width="1"/>
+  <text x="1545" y="1355" text-anchor="middle" font-weight="bold" font-size="13">Legend</text>
+  <line x1="1420" y1="1370" x2="1670" y2="1370" stroke="#9CA3AF"/>
+
+  <text x="1430" y="1395" font-size="11" font-weight="bold">Multiplicity</text>
+  <text x="1430" y="1413" font-size="11">1 — exactly one</text>
+  <text x="1430" y="1430" font-size="11">0..1 — zero or one</text>
+  <text x="1430" y="1447" font-size="11">1..* — one or many</text>
+  <text x="1430" y="1464" font-size="11">0..* — any number</text>
+
+  <text x="1430" y="1489" font-size="11" font-weight="bold">Relationships</text>
+
+  <line x1="1430" y1="1503" x2="1480" y2="1503" class="rel" marker-end="url(#inherit)"/>
+  <text x="1495" y="1507" font-size="11">Inheritance</text>
+
+  <line x1="1430" y1="1525" x2="1480" y2="1525" class="rel" marker-start="url(#aggregation)"/>
+  <text x="1495" y="1529" font-size="11">Aggregation</text>
+
+  <line x1="1430" y1="1547" x2="1480" y2="1547" class="rel" stroke-dasharray="5,4"/>
+  <text x="1495" y="1551" font-size="11">Isolated (dashed)</text>
+
+  <text x="1430" y="1575" font-size="11" font-weight="bold">Notation</text>
+  <text x="1430" y="1593" font-size="11">- private attribute</text>
+  <text x="1430" y="1606" font-size="11">+ public method</text>
+
+  <!-- ===================== PHASE COVERAGE ===================== -->
+  <rect x="40" y="1640" width="1620" height="180" fill="#FFFFFF" stroke="#9CA3AF" stroke-width="1"/>
+  <text x="850" y="1664" text-anchor="middle" font-weight="bold" font-size="14">Phase → Class Mapping</text>
+  <line x1="40" y1="1675" x2="1660" y2="1675" stroke="#D1D5DB"/>
+
+  <text x="60"  y="1697" font-size="11"><tspan font-weight="bold">Phase 1</tspan> Foundation / Catalog Seed → Career, Skill, Question</text>
+  <text x="60"  y="1715" font-size="11"><tspan font-weight="bold">Phase 2</tspan> Authentication → User, RefreshToken</text>
+  <text x="60"  y="1733" font-size="11"><tspan font-weight="bold">Phase 3</tspan> Profile &amp; Dashboard → Student (extends User)</text>
+  <text x="60"  y="1751" font-size="11"><tspan font-weight="bold">Phase 4</tspan> Three Assessments → Assessment, Question</text>
+  <text x="60"  y="1769" font-size="11"><tspan font-weight="bold">Phase 5</tspan> Career Recommendations → Recommendation, Career, Skill</text>
+
+  <text x="860" y="1697" font-size="11"><tspan font-weight="bold">Phase 6</tspan> Skill Gaps &amp; Roadmaps → SkillGap, Roadmap</text>
+  <text x="860" y="1715" font-size="11"><tspan font-weight="bold">Phase 7</tspan> Voice Mock Interview → InterviewSession, Question</text>
+  <text x="860" y="1733" font-size="11"><tspan font-weight="bold">Phase 8</tspan> PDF Report Generation → Report</text>
+  <text x="860" y="1751" font-size="11"><tspan font-weight="bold">Phase 9</tspan> Numerology (isolated) → NumerologyProfile</text>
+  <text x="860" y="1769" font-size="11"><tspan font-weight="bold">Phase 10</tspan> Admin &amp; Hardening → Admin (extends User)</text>
+
+  <text x="850" y="1810" text-anchor="middle" font-weight="bold" font-size="14">Figure 4.5 — Class Diagram (Complete CareerIQ System · 14 Classes · All 10 Phases)</text>
+</svg>
